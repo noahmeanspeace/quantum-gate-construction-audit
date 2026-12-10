@@ -1,0 +1,82 @@
+[
+  {
+    "file": "brown_2010.pdf",
+    "pages": [1, 6, 7, 8],
+    "url": "https://strathprints.strath.ac.uk/25773/1/526473.pdf",
+    "locator": "7–8, §3.1.1–2, Proposition 3.3 and Tables 1–2",
+    "claim": "No-slip full plane channel, U=1−x². At fixed α=1.020551 all eigenvalues lie below the real c axis at R=5772.221817, and at least one has positive imaginary part at R=5772.221818. Table 2 certifies additional discrete stable pairs.",
+    "reason": "Only the unstable endpoint gives a global upper bound on the first Reynolds number. The certificate at one α cannot give the matching global lower bound.",
+    "grade": "PARTIAL",
+    "sha256": "36ecf2ea6618ba20405d45704128dc1b891b20207c27d5e75e302354f58c2db1"
+  },
+  {
+    "file": "critical_lemma41.pdf",
+    "pages": [1, 17],
+    "url": "https://ri2t.kyushu-u.ac.jp/~watanabe/RESERCH/CODE/OS/lemma41.pdf",
+    "locator": "1, 17; Lemma 4.1",
+    "claim": "For the specified Galerkin data and corrections ‖w*‖_X<1, the residual satisfies ‖g(w*)‖_X0≤85818‖w*‖²_X+δ. Approximate inputs include α≈1.02054745 and R≈5772.22181621.",
+    "reason": "This auxiliary lemma supports a local existence estimate. It does not state the final radius or exclude earlier unstable modes.",
+    "grade": "PARTIAL",
+    "sha256": "0ec8ebf924d048ca89ba6c71eb8180a47b4b25dd2f30349df02dbb854f492fb3"
+  },
+  {
+    "file": "critical_lemma42.pdf",
+    "pages": [1, 2],
+    "url": "https://ri2t.kyushu-u.ac.jp/~watanabe/RESERCH/CODE/OS/lemma42.pdf",
+    "locator": "1; Lemma 4.2",
+    "claim": "At N=200, the projected operator on the complement and the two terms in the bound for q:X→Y have explicit bounds ν₁=0.5762, ν₂=6467 and ν₃=12750 for the stated projections and norms.",
+    "reason": "These local operator estimates alone do not enclose the global onset.",
+    "grade": "PARTIAL",
+    "sha256": "80b947ea4efbd08b0e926bdf6d47668013dc58061004f40051da214cc42e8976"
+  },
+  {
+    "file": "msj_2022_summaries.pdf",
+    "pages": [100],
+    "url": "https://www.mathsoc.jp/assets/pdf/activity/meeting/saitama22mar/summary22mar_ja_20220304.pdf",
+    "locator": "100, Applied Mathematics talk 44",
+    "claim": "The conference abstract reports enclosure of a strong candidate for critical Reynolds number using spectral Galerkin approximate solutions, small residual and a fixed-point theorem. It states no interval endpoints or verified global parameter domain.",
+    "reason": "Abstract-level announcement of the same local objective. The available summary contains no complete global theorem.",
+    "grade": "PARTIAL",
+    "sha256": "30cd01f6a34939ba7ac9fbc90dbfc7b2d01ab8973acb133386f72e5371428a96"
+  },
+  {
+    "file": "watanabe_2008_rims.pdf",
+    "pages": [1, 2, 6, 7, 8, 9],
+    "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1614-02.pdf",
+    "locator": "6–8, Theorems 1–2 and numerical example",
+    "claim": "At α=1.02 and R=5775 the fixed-point verification yields at least one eigenvalue with negative real part in the authors’ λ convention, giving instability of clamped plane Poiseuille flow.",
+    "reason": "A single verified unstable pair constrains the threshold from above. This is the RIMS account of the authors’ method.",
+    "grade": "PARTIAL",
+    "sha256": "470b336ba3fea763b4c584a2c854398b38bbefa184c8eebabca4b9bacb07d3ea"
+  },
+  {
+    "file": "watanabe_2010_rims.pdf",
+    "pages": [2, 3, 4, 5, 10, 11, 12],
+    "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1719-13.pdf",
+    "locator": "2, 5, 10–12; Theorem 1 and §6",
+    "claim": "Given invertibility of the shifted operator and the stated inverse-norm bound, an open disk about μ is free of eigenvalues; the generalized formula (21) has radius 1/(C_p M̂). Section 1.2 sets up Orr–Sommerfeld; §6 computes Allen–Cahn examples.",
+    "reason": "The exclusion method is relevant. The computed examples in this source do not locate the Poiseuille critical point.",
+    "grade": "PARTIAL",
+    "sha256": "851c858dd624aca77a2439c9f38315770470dff3104c5b5555a2a3723a19e11f"
+  },
+  {
+    "file": "watanabe_2011.pdf",
+    "pages": [1, 2, 3, 4],
+    "url": "https://www.jstage.jst.go.jp/article/nolta/2/1/2_1_123/_pdf",
+    "locator": "2–4, Theorems 1–2 and §4",
+    "claim": "For a bounded inverse of L̂ with L²→Δ̃ norm ≤M̂, |λ−μ|<1/M̂ contains no eigenvalue. On the full clamped channel, interval exclosures establish stability at R=2500 and α=1.019.",
+    "reason": "The computed coverage is one parameter pair, in addition to the preliminary analytical sufficient stability region.",
+    "grade": "PARTIAL",
+    "sha256": "9085941c52b44f210618538156e554251b99e2021500e780c388c1b7bcc72313"
+  },
+  {
+    "file": "watanabe_kaken_15H03637.pdf",
+    "pages": [2, 3],
+    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-15H03637/15H03637seika.pdf",
+    "locator": "2–3, §3(3)",
+    "claim": "This project report describes the aim of enclosing the critical Reynolds number for the Orr–Sommerfeld equation. It supplies no theorem with global exclusion quantifiers, final interval or certified curvature.",
+    "reason": "The item is a research objective, with no competing theorem stated.",
+    "grade": "SAFE",
+    "sha256": "dc58a17bc9c1e6a9408326c3eda5ff463f12a95dd5ce30d2ab7ddd34c3392ff0"
+  }
+]

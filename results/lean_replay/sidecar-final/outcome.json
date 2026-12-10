@@ -1,0 +1,89 @@
+{
+  "observed_utc": "2026-11-29T11:26:22.795170+00:00",
+  "primary": {
+    "Pair": {
+      "declaration": "OAI.DimensionTen.main_pair",
+      "query_exit": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "query_log": "query-Pair.log",
+      "export": {
+        "challenge": {
+          "exit": 0,
+          "bytes": 43392784,
+          "sha256": "557b4fb7e075df64673c28ffbf6a04c8d92faf183dd726fa0c37b3aa453400f4"
+        },
+        "solution": {
+          "exit": 0,
+          "bytes": 1850694731,
+          "sha256": "6e5eb49630a6afc3aa6af84e2b07599d354a93e66722cbf1d77a6ce2e0ca4a74"
+        }
+      },
+      "verification_exit": 0,
+      "stages": {
+        "Comparator.compareAt passed": true,
+        "Comparator.checkAxioms passed": true,
+        "Lean default kernel accepts the solution": true,
+        "Comparator.runBuiltinKernel and quotient post-check passed": true
+      },
+      "local_kernel_accepted": true,
+      "parsed_declarations": {
+        "challenge": 11501,
+        "solution": 80930
+      }
+    },
+    "Channel": {
+      "declaration": "OAI.DimensionTen.exists_channel_fin21",
+      "query_exit": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "query_log": "query-Channel.log",
+      "export": {
+        "challenge": {
+          "exit": 0,
+          "bytes": 28749277,
+          "sha256": "a394d033c11e50c4d3bc947c3a5682b7b85235e8bc155bbb19451669d239ab2a"
+        },
+        "solution": {
+          "exit": 0,
+          "bytes": 1853839050,
+          "sha256": "c464cf699c89659523cd9544c04cde5212a90649460f8627768d08695608e332"
+        }
+      },
+      "verification_exit": 0,
+      "stages": {
+        "Comparator.compareAt passed": true,
+        "Comparator.checkAxioms passed": true,
+        "Lean default kernel accepts the solution": true,
+        "Comparator.runBuiltinKernel and quotient post-check passed": true
+      },
+      "local_kernel_accepted": true,
+      "parsed_declarations": {
+        "challenge": 7476,
+        "solution": 81184
+      }
+    }
+  },
+  "state_key": {
+    "declaration": "OAI.DimensionTen.main_state",
+    "query_exit": null,
+    "axioms": null,
+    "configured_challenge": false,
+    "comparator_kernel_replay": false,
+    "supplementary_objects": {},
+    "build_exits": {
+      "FiniteReadout": 143,
+      "StateDensity": null,
+      "StateKey": null
+    },
+    "evidence_level": "source_only_for_main_state",
+    "stop_reason": "Supplementary run stopped for caller deadline; see deadline-freeze.log.",
+    "proof_scope": "Typed finite total terminal readouts and their specified output closure; operational representation theorem unverified."
+  }
+}

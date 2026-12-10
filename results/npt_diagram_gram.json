@@ -1,0 +1,28 @@
+{
+  "decimal_precision": 80,
+  "absolute_tolerance": "1.0e-65",
+  "integer_scale": 40,
+  "operators": {
+    "J_plus_Q": {
+      "absolute_eigenpair_residual_inf": "2.03701e-75",
+      "max_absolute_scaled_root_error": "6.32119e-76",
+      "max_absolute_physical_multiplicity_error": "1.32646e-76",
+      "checked_regular_eigenvalues": 24,
+      "checked_physical_dimension": 4096
+    },
+    "J_minus_Q": {
+      "absolute_eigenpair_residual_inf": "2.76798e-75",
+      "max_absolute_scaled_root_error": "1.78376e-75",
+      "max_absolute_physical_multiplicity_error": "6.91973e-76",
+      "checked_regular_eigenvalues": 24,
+      "checked_physical_dimension": 4096
+    },
+    "Q_Gamma_in": {
+      "absolute_eigenpair_residual_inf": "8.31857e-76",
+      "max_absolute_scaled_root_error": "5.00015e-76",
+      "max_absolute_physical_multiplicity_error": "8.118e-76",
+      "checked_regular_eigenvalues": 24,
+      "checked_physical_dimension": 4096
+    }
+  }
+}

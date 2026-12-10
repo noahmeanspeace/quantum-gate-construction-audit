@@ -1,0 +1,460 @@
+[
+  {
+    "prefix": "A-Counterexample-to-Kaplanskys",
+    "select": [
+      "op:main"
+    ],
+    "claim": "Odd prime p is the least divisor >1 of (m!)²+1, m=binom(1200,600). Over a specified field of size p⁴ the constructed torsion group algebra admits ab=1 with ba≠1.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The finite Heisenberg shift/diagonal representation supplies a matrix block in the group algebra. There are no classical spins or Gibbs covariance."
+      }
+    }
+  },
+  {
+    "prefix": "A-two-dimensional-area-law",
+    "select": [
+      "thm:area"
+    ],
+    "claim": "Finite induced square-lattice domains, fixed local dimension, finite interaction range and strength, unique ground vector and uniform positive spectral gap. Every subset has entropy bounded by a constant times its boundary size.",
+    "decisions": {
+      "#2": {
+        "grade": "SAFE",
+        "reason": "The coherent probability measure in the replica proof is on a symmetric finite-dimensional tensor space. Its Husimi label supplies no single-mode Wigner L¹ bound."
+      }
+    }
+  },
+  {
+    "prefix": "Almost-everywhere-Fourier",
+    "select": [
+      "lemma:thermal-monotonicity",
+      "thm:main"
+    ],
+    "claim": "Full Fourier partial sums converge almost everywhere to each complex f in L log L on the circle.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The auxiliary Gibbs density is on a circle. Cosine-character covariance under its positive Fourier weights concerns an abelian system."
+      }
+    }
+  },
+  {
+    "prefix": "An-Isolated-Particle",
+    "contexts": [["build/sections/04-parity.tex", 10, 16]],
+    "select": [
+      "par:association",
+      "par:covariance",
+      "intro:main"
+    ],
+    "claim": "Any finite graph, q_x on S² with product uniform reference measure, zero external field and pair weights J_xy≥0. Each of two monomials has even degree and uses just one coordinate. Their covariance is nonnegative for the same coordinate and nonpositive for distinct coordinates.",
+    "decisions": {
+      "N6": {
+        "grade": "PARTIAL",
+        "reason": "Taking P=q_A^3 q_B^3 and Q=q_C^3 q_D^3 gives the entire C_z subclaim (COLLISION). The dot-product covariance includes six mixed-component terms of opposite allowed sign; the separate absolute covariance bound does not settle their sum."
+      }
+    }
+  },
+  {
+    "prefix": "Blochs-Law",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "Fixed positive spin S in three dimensions, symmetric nonnegative finite-range interaction generating Z³. The low-temperature magnetization deficit times β^(3/2) tends to ζ(3/2)/(8π^(3/2)√det D).",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "This thermodynamic quantum magnetization law supplies no sign for finite classical four-spin covariances."
+      }
+    }
+  },
+  {
+    "prefix": "Continuum-Coulomb",
+    "select": [
+      "thm:main",
+      "thm:source"
+    ],
+    "claim": "Clamped distinct rational nuclear positions, binary positive charges, unary electron number and a promised electronic energy threshold gap. The decision problem is QMA-hard even for constructed gaps ≥1.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The source reduction uses quantum spin Hamiltonians with signed interactions. Neither the spin space nor the tested observable matches N6."
+      }
+    }
+  },
+  {
+    "prefix": "Entanglement-with-zero",
+    "contexts": [["build/source/sections/introduction.tex", 69, 78], ["build/source/sections/introduction.tex", 91, 99], ["build/source/sections/transcripts.tex", 77, 196]],
+    "select": [
+      "thm:main-pair",
+      "thm:main-channel",
+      "thm:main-state",
+      "prop:channel-completion"
+    ],
+    "claim": "For two CP and completely copositive maps on M10 the composite Choi matrix is nonzero with product-free range. Trace preservation is not imposed on this pair. A separate CPTP and PPT map on M21 has a non-EB square. For the normalized ten-dimensional Choi state, each admitted almost-surely completed bit protocol on n≥1 copies, with the purification and public transcript retained by Eve, has unhalved trace-norm error ≥1/5 to every ideal bit.",
+    "decisions": {
+      "#3": {
+        "grade": "COLLISION",
+        "reason": "This covers unrestricted two-map PPT composition and the single-channel square, with the stated dimension and normalization distinction. The restricted zero-key assertion has separate hypotheses and proof coverage."
+      },
+      "#1": {
+        "grade": "SAFE",
+        "reason": "The normalized composite Choi state is PPT because output transposition after the second map is CP. Its key obstruction gives no NPT witness."
+      },
+      "N1": {
+        "grade": "SAFE",
+        "reason": "POVMs and the cited qutrit literature give no two-qutrit isotropic steering certificate or threshold."
+      },
+      "N10": {
+        "grade": "SAFE",
+        "reason": "The operational key protocols and Choi construction give no two-qutrit Werner steering result."
+      },
+      "N5": {
+        "grade": "SAFE",
+        "reason": "The Kraus maps and words describing protocols give no fixed-length spanning index for primitive Kraus tuples."
+      }
+    }
+  },
+  {
+    "prefix": "Essential-Singularity",
+    "contexts": [["build/sections/mass.tex", 55, 70]],
+    "select": [
+      "thm:main"
+    ],
+    "claim": "For the planar XY spin law approaching the transition from below, √(b_c−b) log ξ(b) tends to a finite strictly positive constant.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "Cosine-character positivity and monotonicity apply to planar rotators with S¹ spins."
+      }
+    }
+  },
+  {
+    "prefix": "Exact-mass-asymptotics",
+    "select": [
+      "thm:main",
+      "lem:wilson-signs"
+    ],
+    "claim": "Square-lattice O(4) model. Its full transfer gap times exp(πβ)/√β tends to 32 exp(π/4−1/2); the finite-graph sign lemma uses four-component spins and also states its planar-rotator analogue.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The covariance signs occur in a closely analogous lemma for O(4); the radial/angular measure changes for S² spins. Family 215's separate O(3) lemma is the direct overlap."
+      }
+    }
+  },
+  {
+    "prefix": "Exponential-decay",
+    "select": [
+      "lem:edge-correlation-inequalities",
+      "thm:main"
+    ],
+    "claim": "Integer n≥3, finite β>0, finite free nearest-neighbour square-lattice subgraph, strengths in [0,β]. The ordinary dot-product two-point function is between zero and A exp(−m‖x−y‖).",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "Taking n=3 bounds a two-point function. Its sign or size does not fix a truncated four-point function on arbitrary graphs."
+      }
+    }
+  },
+  {
+    "prefix": "Gaussian-free-field-limits",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "For fixed x∈[1/√2,1], the rescaled weighted integer Lipschitz height in the stipulated inside approximations converges as a random distribution to a Gaussian free field with convergence of all test moments.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "Griffiths comparison is for an auxiliary Ising law. Both dated manuscript directories were checked separately."
+      }
+    }
+  },
+  {
+    "prefix": "Local-smoothing",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "Annular frequency projection at N≥2, cutoff supported off the origin, dimension n≥2 and critical p. A logarithmic Lᵖ space-time bound controls the wave propagator applied to the projected input.",
+    "decisions": {
+      "#2": {
+        "grade": "SAFE",
+        "reason": "Husimi density describes a windowed scalar wave in the proof; the target compares two optical quasiprobabilities of every single-mode state."
+      }
+    }
+  },
+  {
+    "prefix": "Quenched-SLE",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "For small positive disorder and deterministic square-lattice approximations of a bounded marked Jordan domain, the FK-Ising interface law converges to SLE₁₆/₃ in probability over the environment.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The comparison involves Ising boundary conditions and random clusters. The spins do not have the O(3) single-site law."
+      }
+    }
+  },
+  {
+    "prefix": "Sharp-mass-bounds",
+    "contexts": [["build/sections/preliminary.tex", 1038, 1056]],
+    "select": [
+      "thm:main"
+    ],
+    "claim": "At sufficiently large β the periodic O(4) square model has a unique local limit and transfer gap between c√β e^(−πβ) and C√β e^(−πβ), with an accompanying block-scale assertion.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The conditional comparison uses plane rotators and Ising variables inside an O(4) mass argument. It gives no arbitrary-graph O(3) dot-product covariance sign."
+      }
+    }
+  },
+  {
+    "prefix": "Spontaneous-magnetization",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "For integer d≥3 and fixed quantum spin S≥1/2 at sufficiently low temperature, a translation-invariant equilibrium state satisfies ω(S₀ᶻ)≥S/4.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The result concerns an infinite-volume quantum order parameter."
+      }
+    }
+  },
+  {
+    "prefix": "The-Reconstruction-Threshold",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "For ferromagnetic four-state broadcasting, dλ²≤1 gives vanishing reconstruction advantage on the d-ary tree (integer d≥2) and Poisson(d) Galton–Watson tree (d>0).",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The posterior channel has four discrete labels. Its reconstruction threshold gives neither classical O(3) covariance."
+      }
+    }
+  },
+  {
+    "prefix": "The-canonical-massive",
+    "contexts": [["build/sections/preliminary.tex", 841, 857]],
+    "select": [
+      "thm:main",
+      "prop:preliminary"
+    ],
+    "claim": "A tuned sequence of two-dimensional square-lattice O(3) Gibbs laws with dyadic meshes and rescaled fields has a massive continuum limit. The preliminary mixing estimate compares square/rectangular laws.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The proof applies positivity to conditional XY and Ising energy observables. The article does not identify their conditional signs with the unconditional finite-graph C_dot."
+      }
+    }
+  },
+  {
+    "prefix": "The-critical-correlation-exponent",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "At the transition of the planar XY lattice model, log C(n)/log n tends to −1/4 along positive integers.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "Its planar-rotator correlation inequalities have two component spins and a two-point decay conclusion."
+      }
+    }
+  },
+  {
+    "prefix": "The-entropy-photon",
+    "select": [
+      "thm:epni"
+    ],
+    "claim": "Independent n-mode input states, finite n and total mean photon number in each input, passive beam splitter of transmissivity in [0,1]. Output entropy photon number obeys the beam-splitter weighted lower bound.",
+    "decisions": {
+      "#2": {
+        "grade": "SAFE",
+        "reason": "The functional is the entropy photon number of the beam-splitter output. Husimi/Wehrl references do not yield the target sharp Rényi–Wigner inequality."
+      }
+    }
+  },
+  {
+    "prefix": "The-first-lattice",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "Fixed positive quantum spin, three-dimensional nearest-neighbour lattice. After the stated spin-wave subtraction the residual magnetization deficit is o((βS)^−5/2).",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "A low-temperature expansion for quantum magnetization gives no finite classical truncated-correlation sign."
+      }
+    }
+  },
+  {
+    "prefix": "The-joint-scaling",
+    "select": [
+      "thm:main",
+      "prop:comparison"
+    ],
+    "claim": "Self-dual critical Ashkin–Teller parameters J>0, U≤J and sinh(2J)=e^(−2U), bounded Jordan domain and admissible polygonal approximations. Heights and clusters converge jointly as specified.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The comparison with pins and wires uses discrete spin/edge variables. Both dated versions are in the inventory."
+      }
+    }
+  },
+  {
+    "prefix": "The-periodic-spin",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "Periodic quantum spin-one Heisenberg chain, even L≥60. The unique ground state has a uniformly positive gap, with a stronger bound for even L≥2304.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "Spectral gaps of the quantum chain and classical O(3) Gibbs covariances are different observables."
+      }
+    }
+  },
+  {
+    "prefix": "The-sharp-exponential",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "Symmetric Bernoulli sign matrix with independent upper-triangular entries. The singularity probability equals 2^(−n+o(n)).",
+    "decisions": {
+      "N5": {
+        "grade": "SAFE",
+        "reason": "Hoffman–Wielandt controls spectral perturbations of symmetric matrices; this use involves no primitive CP map or Kraus-word span."
+      }
+    }
+  },
+  {
+    "prefix": "The-sharp-singularity",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "Symmetric sign matrix with fixed positive-sign probability p∈(0,1). The nth root of its singularity probability tends to p²+(1−p)².",
+    "decisions": {
+      "N5": {
+        "grade": "SAFE",
+        "reason": "The Hoffman–Wielandt perturbation bound concerns ordered eigenvalues. It gives no matrix-product length."
+      }
+    }
+  },
+  {
+    "prefix": "The-spherical-magnetization",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "Fixed quantum spin, nearest-neighbour ferromagnet on even periodic cubes and fixed sufficiently large finite β. The spatially averaged magnetization has a uniform-direction law at fixed nonzero length in the volume limit.",
+    "decisions": {
+      "N6": {
+        "grade": "SAFE",
+        "reason": "The spherical law concerns the total quantum magnetization; it is not a four-site covariance for classical spins."
+      }
+    }
+  },
+  {
+    "prefix": "Universality-of-critical",
+    "select": [
+      "thm:main"
+    ],
+    "claim": "Critical quench and edge normalization in the spherical Sherrington–Kirkpatrick model. For almost every edge realization the theorem constructs entrance densities and a limiting autocorrelation semigroup.",
+    "decisions": {
+      "N3": {
+        "grade": "SAFE",
+        "reason": "5772 is the end page of a cited spin-glass article. No Reynolds number, plane channel, or Orr–Sommerfeld spectral problem occurs in the result."
+      }
+    }
+  },
+  {
+    "prefix": "2512.21848v2",
+    "select": [
+      "lines:364-375",
+      "lines:421-439",
+      "lines:471-471"
+    ],
+    "claim": "Physics-informed finite-parameter LHS fits on sampled settings. Two-qubit Werner and two-qutrit isotropic states are the models. Figure parameters for qutrit POVMs include 200 hidden variables and 300 sampled measurements per gradient step.",
+    "decisions": {
+      "N1": {
+        "grade": "PARTIAL",
+        "reason": "The loss change near v≈0.3 suggests a POVM advantage over the 5/12 projective baseline. No finite all-strategy separating certificate at v<5/12 or matching POVM threshold bounds are furnished."
+      },
+      "N10": {
+        "grade": "SAFE",
+        "reason": "The Werner example has local dimension two. The qutrit example uses the isotropic family."
+      }
+    }
+  },
+  {
+    "prefix": "2607.21265v1",
+    "select": [
+      "lines:328-427"
+    ],
+    "claim": "No-slip plane Poiseuille flow, even eigenmodes in the explicitly bounded Tollmien–Schlichting region H. The theorems take sufficiently small |α| or ν, with ε=ν/|α| small.",
+    "decisions": {
+      "N3": {
+        "grade": "PARTIAL",
+        "reason": "Unique simple branches cross transversely at viscosities of orders |α|⁷ and |α|¹¹. These are high-Reynolds branches; the bounds neither enclose the finite first nose nor exclude all α and both parities below it."
+      }
+    }
+  },
+  {
+    "prefix": "2611.30969v1",
+    "select": [
+      "lines:85-95",
+      "lines:106-110",
+      "lines:214-225"
+    ],
+    "claim": "Single-mode normalized state in the paper’s phase-space convention. The sharp 1/(8π) coefficient is posed for every state, with equality only for coherent states. Pure-state sufficiency and the all-state 1/(4π) bound are propositions.",
+    "decisions": {
+      "#2": {
+        "grade": "PARTIAL",
+        "reason": "The sharp inequality and its counterexample search remain open in this source. Results for changed Rényi order and the weakened constant have different conclusions."
+      }
+    }
+  },
+  {
+    "prefix": "2611.34921v1",
+    "select": [
+      "lines:52-62"
+    ],
+    "claim": "Werner state (23 I−3 Swap)/1448 on C⁸⊗C⁸. For every n and every successful separable operation producing two qubits, Bell fidelity is claimed ≤(1+√2)/4, implying zero two-way distillable entanglement despite NPT.",
+    "decisions": {
+      "#1": {
+        "grade": "COLLISION",
+        "reason": "The quantified source claim addresses NPT bound entanglement for arbitrary copy number. This decision records claimed theorem scope; independent validity is workflow B."
+      },
+      "N10": {
+        "grade": "SAFE",
+        "reason": "A dimension-eight distillation theorem supplies no two-qutrit steering certificate."
+      },
+      "#3": {
+        "grade": "SAFE",
+        "reason": "The bibliography cites the dimension-ten key manuscript. The theorem of this paper bounds separable-operation outputs on an NPT Werner state and gives no PPT composition."
+      }
+    }
+  },
+  {
+    "prefix": "2001.03514v2",
+    "select": ["lines:322-340", "lines:422-455", "lines:530-557", "lines:565-607"],
+    "claim": "Mix the normalized antisymmetric projector Wᵈ or maximally entangled projector Sᵈ with I/d² with signal weight η. The critical radius is the largest unsteerable η for the specified measurement class. At d=3 the rank minimization for two outcomes has only r=1. The dichotomic radii are 4(1−√(2/3)) and 1−1/√3, respectively. The projective radii are 2/3 and 5/12. A normalized response for arbitrary POVMs on Wᵈ gives R_POVM ≥ [1+(d−1)^(d+1)/d^d]/(d+1).",
+    "decisions": {
+      "N1": {"grade": "PARTIAL", "reason": "For isotropic qutrits the separation is between all binary measurements and projective measurements with three outcomes. Both thresholds lie at or above 5/12. This supplies no certified steering witness below 5/12."},
+      "N10": {"grade": "PARTIAL", "reason": "The response gives arbitrary-POVM unsteerability for η≤43/108 in dimension three. Projective steerability above 2/3 gives an upper bound on the arbitrary-POVM threshold. The interval between these bounds remains unresolved by this construction."},
+      "#1": {"grade": "SAFE", "reason": "The bibliography discusses bound entanglement. The computed critical radii test single-copy steering and place no arbitrary-copy restriction on entanglement distillation."}
+    }
+  },
+  {
+    "prefix": "quant-ph/0703018v2",
+    "select": ["lines:145-167", "lines:223-236", "lines:324-339", "lines:403-439", "lines:452-457"],
+    "claim": "For maximally entangled signal on Cᵈ⊗Cᵈ mixed with white noise, the Haar hidden-state construction simulates arbitrary POVMs at p=(3d−1)(d−1)^(d−1)/[(d+1)d^d]. The trusted party uses the Born rule on the conjugated hidden state. Convex mixing extends the model down to p=0. Isotropic swap symmetry permits either steering direction. For a general signal the construction incurs the additional visibility penalty in Eq. (asympt pr).",
+    "decisions": {
+      "N1": {"grade": "PARTIAL", "reason": "The construction excludes any finite POVM witness at or below v=8/27 for qutrits. The remaining target is a witness strictly between 8/27 and 5/12. The fitted transition near 0.3 in the later paper lies inside this interval."},
+      "N10": {"grade": "PARTIAL", "reason": "The general noisy-state extension applies to normalized antisymmetric signal in dimension three, with visibility (8/27)/(1+2(1−8/27))=8/65. The stronger 8/27 calculation uses the isotropic signal. The dedicated Werner construction in 2001.03514v2 gives 43/108."},
+      "#1": {"grade": "SAFE", "reason": "Bound entangled states appear in the introduction. The simulated probabilities involve local measurements on one copy. No NPT arbitrary-copy nondistillability theorem is asserted."}
+    }
+  }
+]

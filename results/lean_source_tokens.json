@@ -1,0 +1,32 @@
+{
+  "scope": "Frozen family272/lean source subset; includes comments; dependency kernel audit separate",
+  "files": {
+    "challenge": 2,
+    "build": 1,
+    "solution": 155
+  },
+  "tokens": "\\b(?:sorry|sorryAx|admit|axiom|axioms|native_decide|ofReduceBool|ofReduceNat|implemented_by|extern|unsafe)\\b",
+  "occurrences": [
+    {
+      "group": "challenge",
+      "file": "ComparatorChallenges/DimensionTenChannel.lean",
+      "line": 49,
+      "token": "sorry",
+      "text": "sorry"
+    },
+    {
+      "group": "challenge",
+      "file": "ComparatorChallenges/DimensionTenPair.lean",
+      "line": 120,
+      "token": "sorry",
+      "text": "sorry"
+    },
+    {
+      "group": "build",
+      "file": "lakefile.lean",
+      "line": 313,
+      "token": "unsafe",
+      "text": "unsafe env.evalConstCheck Dependency options ``Dependency name"
+    }
+  ]
+}

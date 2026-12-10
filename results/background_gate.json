@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "scope": "public_primary_background",
+  "as_of": "2026-11-29",
+  "source_manifest": "inputs/background_gate/manifest.json",
+  "definitions": {
+    "subclaim_verdict": "Compared to the named row subclaim. COLLISION means an affirmative theorem on that exact subproblem (source_status identifies preprints). PARTIAL includes corrected historical claims and formulations. SAFE means no affirmative coverage of the specified subclaim.",
+    "target_verdict": "Compared to the target identified by target. COLLISION means full coverage. PARTIAL means a restricted class, bound, or relevant historical assertion. SAFE means an incompatible hypothesis or conclusion. These labels do not distinguish publication status; source_status does.",
+    "pdf_pages": "One-based physical pages of the PDF named by source_id. An empty list means bibliographic record without a frozen journal PDF."
+  },
+  "targets": {
+    "N5": {
+      "target_verdict": "PARTIAL",
+      "statement": "For a primitive CP tuple on M_D(C), w(E) is the first n≥1 such that the span V_n of exactly n Kraus factors equals M_D. T11 asks to reproduce hard families and certify finite-dimensional candidates. W(D) below denotes the supremum over eligible tuples.",
+      "finding": "Full prior overlap for a universal quadratic upper bound, the D=2 extremum, and the specified hard tuples. No general exact extremum for D≥3 established in this comparison. The published upper threshold is D²+2D−3. The Yu preprint lower benchmark is D²−D+1 for D≥3."
+    },
+    "N6.dot": {
+      "target_verdict": "PARTIAL",
+      "statement": "Finite zero-field classical O(3) graph, product of normalized surface measures on S² weighted by exp(Σ βJᵢⱼ Sᵢ·Sⱼ), β,Jᵢⱼ≥0. The observables are S_A·S_B and S_C·S_D, including nonedges.",
+      "finding": "Campbell asserted the unrestricted interacting statement. Its proof was corrected. Established or preprint affirmative results in the frozen texts impose measure, graph, observable or coupling conditions. No valid unrestricted proof or genuine negative covariance was identified here."
+    },
+    "N6.z": {
+      "target_verdict": "COLLISION",
+      "statement": "Under the same fixed-length Gibbs law, test Cov(S_A^z S_B^z,S_C^z S_D^z)≥0.",
+      "finding": "Fully covered by Dunlop (1976), Theorem 2, Eq. (3.1), at zero field. This branch can serve as a positive control."
+    },
+    "#4": {
+      "target_verdict": "PARTIAL",
+      "statement": "For any complex normal A,B with spectra (aᵢ),(bᵢ), det(A+B) is conjectured to lie in conv{∏ᵢ(aᵢ+bσ(i)) : σ∈Sₙ}. T11 specifies only N5/N6. Workflow A names #4, interpreted here as the original unrestricted conjecture.",
+      "finding": "The full normal-pair statement in dimensions up to three and several spectral and block classes have affirmative results. No proof or counterexample for arbitrary normal pairs in unrestricted dimension was identified in these sources."
+    }
+  },
+  "rows": [
+    {
+      "id": "W01",
+      "target": "N5",
+      "source_id": "sanz",
+      "locator": "Prop. 1 and following qubit example",
+      "pdf_pages": [
+        2
+      ],
+      "assumptions": "CPTP channel on M_D. q is the first strictly positive power. i is the first power with full Choi rank.",
+      "conclusion": "q ≤ i. For Kraus matrices σ_x,σ_y,σ_z divided by √3, q=1 and i=2.",
+      "source_status": "published theorem",
+      "subclaim": "Equating the two indices",
+      "subclaim_verdict": "SAFE",
+      "target_verdict": "PARTIAL",
+      "reason": "V₁ has dimension 3 in this example. Products of two Pauli matrices span M₂. An upper bound on q alone cannot serve as an upper bound on i."
+    },
+    {
+      "id": "W02",
+      "target": "N5",
+      "source_id": "sanz",
+      "locator": "Prop. 2",
+      "pdf_pages": [
+        2
+      ],
+      "assumptions": "Classical stochastic matrix embedded as the channel with a separate scaled matrix unit for each permitted transition.",
+      "conclusion": "The classical exponent, channel positivity index and exact-length full-rank index coincide in this embedding.",
+      "source_status": "published theorem",
+      "subclaim": "Classical graph benchmark",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Classical Wielandt digraphs give (D−1)²+1. Grouping multiple edges into a single Kraus matrix changes the hypothesis."
+    },
+    {
+      "id": "W03",
+      "target": "N5",
+      "source_id": "sanz",
+      "locator": "Prop. 3 and definitions (b),(c)",
+      "pdf_pages": [
+        2,
+        3
+      ],
+      "assumptions": "Finite-dimensional CPTP channel. Strong irreducibility requires convergence to the unique faithful stationary state with trivial peripheral spectrum.",
+      "conclusion": "Primitivity, eventual full Kraus rank and strong irreducibility are equivalent.",
+      "source_status": "published theorem",
+      "subclaim": "Primitivity criterion for T11 channel certification",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Equivalence establishes finiteness. Prop. 1 controls the direction of the numerical inequality."
+    },
+    {
+      "id": "W04",
+      "target": "N5",
+      "source_id": "sanz",
+      "locator": "Thm. 1, parts 1–3",
+      "pdf_pages": [
+        3
+      ],
+      "assumptions": "Primitive channel, d=dim V₁, D≥2. Parts 2 and 3 impose an invertible member, or a singular member with a nonzero eigenvalue, respectively, in V₁.",
+      "conclusion": "General i≤(D²−d+1)D². The respective special bounds are D²−d+1 and D².",
+      "source_status": "published theorem",
+      "subclaim": "Upper bounds on fixed-length injectivity",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "These are bounds on the correct index under explicit span hypotheses."
+    },
+    {
+      "id": "W05",
+      "target": "N5",
+      "source_id": "sanz",
+      "locator": "Example 1 and Eqs. (6)–(7)",
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "assumptions": "0-based cyclic shift on Cᴰ together with |1⟩⟨D−1|. Use D≥3 for the nonclassical quadratic benchmark.",
+      "conclusion": "The displayed CP tuple first spans M_D at D²−D.",
+      "source_status": "published construction",
+      "subclaim": "Known hard shift-plus-matrix-unit family",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Raw Kraus matrices require a channel normalization. The last two exact ranks were independently checked at D=3,4."
+    },
+    {
+      "id": "W06",
+      "target": "N5",
+      "source_id": "michalek_shitov",
+      "locator": "Thm. 3.5",
+      "pdf_pages": [
+        4
+      ],
+      "assumptions": "Complex matrix subspace L⊂M_D with Lᵏ=M_D for at least one k. Lᵏ uses products of exactly k members.",
+      "conclusion": "An exact homogeneous power is full by ⌊2D²(6+log₂D)⌋.",
+      "source_status": "published theorem (preprint frozen)",
+      "subclaim": "General O(D² log D) bound",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Historical worst-case upper bound. Shitov subsequently obtained quadratic order."
+    },
+    {
+      "id": "W07",
+      "target": "N5",
+      "source_id": "ekblad",
+      "locator": "Thm. A",
+      "pdf_pages": [
+        1
+      ],
+      "assumptions": "Primitive unital Schwarz map on M_D, D≥2. Trace preservation is optional.",
+      "conclusion": "q≤2(D−1)², where each nonzero positive semidefinite input becomes positive definite after q iterations.",
+      "source_status": "published theorem (arXiv v3)",
+      "subclaim": "Quadratic bound on the N5 word span inferred from q",
+      "subclaim_verdict": "SAFE",
+      "target_verdict": "SAFE",
+      "reason": "The bounded quantity tests the orbit of each input direction. It does not impose full Choi rank."
+    },
+    {
+      "id": "W08",
+      "target": "N5",
+      "source_id": "ekblad",
+      "locator": "Thm. B and its proof",
+      "pdf_pages": [
+        2,
+        6
+      ],
+      "assumptions": "Primitive 2-positive map on M_D, D≥2, including general primitive CP maps. No unitality or trace-preservation assumption.",
+      "conclusion": "The same 2(D−1)² upper bound holds for q.",
+      "source_status": "published theorem (arXiv v3)",
+      "subclaim": "General CP extension applied to the N5 word span",
+      "subclaim_verdict": "SAFE",
+      "target_verdict": "SAFE",
+      "reason": "Broadening the map class preserves the strict-positivity definition. Theorem B gives no bound on w by itself."
+    },
+    {
+      "id": "W09",
+      "target": "N5",
+      "source_id": "jia_capel",
+      "locator": "Thm. 1 and Eq. (5)",
+      "pdf_pages": [
+        8,
+        9,
+        10
+      ],
+      "assumptions": "g≥2 generators of M_D(C) with the Lebesgue-generic quantifier on tuples, fixed g for asymptotic order.",
+      "conclusion": "The set with exact-length index greater than 2⌈log_g D⌉ is null. Counting gᵏ≥D² supplies a lower bound.",
+      "source_status": "published theorem (arXiv v3)",
+      "subclaim": "Generic homogeneous word-span bound",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Sparse hard tuples can lie in the exceptional set. A search over them need not obey the generic upper bound."
+    },
+    {
+      "id": "W10",
+      "target": "N5",
+      "source_id": "jia_capel",
+      "locator": "Cor. 1, Eqs. (8)–(9)",
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "assumptions": "Translation-invariant MPS matrices with the same generic ensemble and physical dimension g≥2.",
+      "conclusion": "For L≥2⌈log_g D⌉ the length-L contraction map Γ_L is injective almost surely.",
+      "source_status": "published corollary",
+      "subclaim": "MPS injectivity formulation",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "The trace pairing identifies injectivity with the same exact-length full span."
+    },
+    {
+      "id": "W11",
+      "target": "N5",
+      "source_id": "jia_capel",
+      "locator": "Cor. 4 and Appendix A",
+      "pdf_pages": [
+        15,
+        16,
+        24,
+        25
+      ],
+      "assumptions": "Random normalized Kraus tuple, ΣAᵢ†Aᵢ=I, with the natural smooth sampling measure on isometries and fixed g≥2.",
+      "conclusion": "The generic full Kraus rank index has order Θ(log D). q inherits the upper bound.",
+      "source_status": "published corollary",
+      "subclaim": "Generic CPTP formulation",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "The probability-one statement uses the normalized ensemble. Arbitrary deterministic channels are outside that quantifier."
+    },
+    {
+      "id": "W12",
+      "target": "N5",
+      "source_id": "shitov",
+      "locator": "Question 2, Thm. 3, §4",
+      "pdf_pages": [
+        1,
+        4,
+        5
+      ],
+      "assumptions": "D≥2, at least one homogeneous product space is full. Question 2 is over C and the proof treats a field.",
+      "conclusion": "The frozen early v1 states W(D)≤D²+2D−4.",
+      "source_status": "early author version, constant differs in journal",
+      "subclaim": "Universal quadratic order for the exact-length index",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Use the published threshold in W13. The constant in this preprint must be identified with its version."
+    },
+    {
+      "id": "W13",
+      "target": "N5",
+      "source_id": "shitov_journal",
+      "locator": "Published abstract, 3 September 2026",
+      "pdf_pages": [],
+      "assumptions": "D×D matrices over a field with one exact-length power spanning M_D.",
+      "conclusion": "All lengths k≥D²+2D−3 span M_D.",
+      "source_status": "published abstract verified, journal proof PDF unavailable",
+      "subclaim": "Universal quadratic order for the exact-length index",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "The order is already established. The threshold in the published abstract differs by one from the frozen full preprint. Neither asserts the optimal value for each D."
+    },
+    {
+      "id": "W14",
+      "target": "N5",
+      "source_id": "yu",
+      "locator": "Thm. 1.2, Eqs. (2)–(4), Remark 6.1",
+      "pdf_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "assumptions": "Any field, D≥3. In one-based matrix-unit notation, A = E(2,1) + Σ_{i=3}^{D−1} E(i+1,i) + E(1,D) + E(2,D), B = E(3,2).",
+      "conclusion": "Vₖ=M_D iff k≥D²−D+1 for that pair. Hence W(D)≥D²−D+1.",
+      "source_status": "public preprint theorem, finite ranks independently checked",
+      "subclaim": "Sparse two-generator hard family and the lower bound D²−D+1",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Proof reduces k≥D to membership of every integer in [k−2D+1,k−1] in ⟨D−1,D⟩. Its last gap is D²−3D+1. Full span persists once attained. Remark 6.1 covers CPTP normalization over C."
+    },
+    {
+      "id": "W15",
+      "target": "N5",
+      "source_id": "yu",
+      "locator": "Prop. 5.1 and Remark 5.2",
+      "pdf_pages": [
+        5
+      ],
+      "assumptions": "All fields, D=2. Only tuples with eventual full span enter the maximum.",
+      "conclusion": "W(2)=3. The matrices E₁₂ and E₁₁+E₂₁ attain it.",
+      "source_status": "public preprint proof of previously known case",
+      "subclaim": "Global extremum in dimension two",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "A dimension-two index of three reproduces an exact extremum. The argument gives no such extremum in D≥3."
+    },
+    {
+      "id": "G01",
+      "target": "N6.dot",
+      "source_id": "orland",
+      "locator": "Thm. 1, Eq. (2.1)",
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "assumptions": "Finite ferromagnetic spin system, nonnegative one-site measure even in each coordinate. Includes uniform sphere measure.",
+      "conclusion": "Every two-site mean scalar product is nonnegative.",
+      "source_status": "published theorem (arXiv v2)",
+      "subclaim": "First Griffiths inequality on unit spins",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "SAFE",
+      "reason": "Controls an untruncated two-point function. The target is a connected four-spin expectation."
+    },
+    {
+      "id": "G02",
+      "target": "N6.dot",
+      "source_id": "orland",
+      "locator": "Thm. 2, Eqs. (1.3),(1.4), Lemma 2 and discussion",
+      "pdf_pages": [
+        2,
+        4,
+        5,
+        8
+      ],
+      "assumptions": "Finite ferromagnet. The single-site Laplace transform must equal exp Ξ(q·q), with Ξ analytic near 0 and all nonconstant Taylor coefficients nonnegative.",
+      "conclusion": "Cov(sₓ·sᵧ,sᵤ·sᵥ)≥0 at arbitrary sites for the admissible measures.",
+      "source_status": "published conditional theorem",
+      "subclaim": "T11 unit-sphere inequality via Orland",
+      "subclaim_verdict": "SAFE",
+      "target_verdict": "SAFE",
+      "reason": "Uniform S² has Laplace transform sinh(t)/t with t=|q|. Its log has t⁴ coefficient −1/180. The sufficient hypothesis fails. The proposed limiting route in §4 is not a proved limit."
+    },
+    {
+      "id": "G03",
+      "target": "N6.dot",
+      "source_id": "herbst",
+      "locator": "Thm. 2.1, Eq. (2.1)",
+      "pdf_pages": [
+        2
+      ],
+      "assumptions": "Independent uniform spins on Sⁿ⁻¹ (n≥2), finite product measure. Both observables lie in the positive-coefficient cone of scalar-product monomials.",
+      "conclusion": "The two observables have nonnegative covariance.",
+      "source_status": "public full-text theorem",
+      "subclaim": "T11 zero-coupling baseline",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Includes a single dot product on each side. Positive interacting Gibbs weights change the measure."
+    },
+    {
+      "id": "G04",
+      "target": "N6.z",
+      "source_id": "dunlop",
+      "locator": "Thm. 2, Eq. (3.1), printed p. 252",
+      "pdf_pages": [
+        6
+      ],
+      "assumptions": "Finite classical S² spins with uniform reference measure, arbitrary Jᵢⱼ≥0, fields aⱼ=(0,0,hⱼ) with hⱼ≥0. Take hⱼ=0 and α=3 for T11.",
+      "conclusion": "Products of spins in one common coordinate have nonnegative covariance. Taking the two products S_A^z S_B^z and S_C^z S_D^z yields C_z≥0.",
+      "source_status": "published theorem",
+      "subclaim": "Entire T11 same-component branch",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "COLLISION",
+      "reason": "The two products may share sites. Powers within a product also lie in the multiplicative cone in Thm. 1. The component statement alone gives no sign for the sum over all nine coordinate pairs in C_dot."
+    },
+    {
+      "id": "G05",
+      "target": "N6.dot",
+      "source_id": "campbell",
+      "locator": "Thm. 2(ii), Lemma 1 and Eq. (14)",
+      "pdf_pages": [
+        3,
+        8,
+        9,
+        15,
+        16
+      ],
+      "assumptions": "Finite graph, zero-field unit-vector O(N) Heisenberg ferromagnet, N≥3, nonnegative pair couplings, free or periodic boundary conditions.",
+      "conclusion": "The original text asserts nonnegative covariance for the scalar products on any two pairs of sites.",
+      "source_status": "historical full-scope claim with invalidated proof",
+      "subclaim": "Full T11 C_dot assertion as originally stated",
+      "subclaim_verdict": "PARTIAL",
+      "target_verdict": "PARTIAL",
+      "reason": "Exact statement-level overlap, but the 2002 erratum supersedes the proof. See G06 and G07. This is a prior assertion, not an established universal inequality."
+    },
+    {
+      "id": "G06",
+      "target": "N6.dot",
+      "source_id": "campbell_erratum",
+      "locator": "Erratum to CMP 218, 99–111, printed pp. 451–452",
+      "pdf_pages": [],
+      "assumptions": "Correction to Campbell’s 2001 paper. Public publisher page identifies the erratum. Its content is reported in Tomar §1.2 (p. 3).",
+      "conclusion": "Campbell’s blanket claim loses its proof. The reported remaining implication concerns an (N−1)-component projection under an additional lower-dimensional hypothesis.",
+      "source_status": "erratum identified, content cross-referenced in Tomar, correction PDF unavailable",
+      "subclaim": "Corrected status of Campbell Thm. 2(ii)",
+      "subclaim_verdict": "PARTIAL",
+      "target_verdict": "PARTIAL",
+      "reason": "No certified negative GKS-II covariance follows from this correction. The independent obstruction to the printed identity is in G07."
+    },
+    {
+      "id": "G07",
+      "target": "N6.dot",
+      "source_id": "tomar",
+      "locator": "Appendix C, Eq. (14)",
+      "pdf_pages": [
+        100,
+        101
+      ],
+      "assumptions": "N=3, three sites k,l,m, repeated index n=k and only J_lm=J>0. Used to test the identity in Campbell’s preprint.",
+      "conclusion": "The two sides of Campbell’s reduction identity have incompatible strong-coupling limits.",
+      "source_status": "public preprint calculation refuting the reduction",
+      "subclaim": "Campbell Lemma 1 as a route to the full inequality",
+      "subclaim_verdict": "SAFE",
+      "target_verdict": "PARTIAL",
+      "reason": "The true left side is (coth x−1/x)/3 with x=βJ, whereas the proposed right side grows as a positive constant times √x. This refutes an intermediate identity."
+    },
+    {
+      "id": "G08",
+      "target": "N6.dot",
+      "source_id": "tomar",
+      "locator": "Thm. 1.1",
+      "pdf_pages": [
+        3
+      ],
+      "assumptions": "Finite cactus, every block an edge or a cycle, N≥2, J≥0. The marked pairs are edges.",
+      "conclusion": "C_dot≥0 for any two distinct edges, strictly positive on a common cycle with all couplings positive.",
+      "source_status": "public preprint theorem",
+      "subclaim": "T11 cycle/cactus edge-pair baselines",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Includes odd cycles and trees. For arbitrary nonedge observables check the augmented graph or use another applicable row."
+    },
+    {
+      "id": "G09",
+      "target": "N6.dot",
+      "source_id": "tomar",
+      "locator": "Thm. 1.3",
+      "pdf_pages": [
+        4
+      ],
+      "assumptions": "N=3, finite graph, arbitrary nonnegative couplings. Add the observable edges ab and cd, with zero coupling when absent. The augmented graph has no W₄ minor.",
+      "conclusion": "C_dot≥0 for the two marked pairs.",
+      "source_status": "public preprint theorem",
+      "subclaim": "All T11 marked pairs on augmented W₄-minor-free graphs",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "W₄ has five vertices, so this includes every graph on at most four vertices, including K₄. The condition tests the graph after adding both measured pairs."
+    },
+    {
+      "id": "G10",
+      "target": "N6.dot",
+      "source_id": "tomar",
+      "locator": "Thm. 3.2",
+      "pdf_pages": [
+        9
+      ],
+      "assumptions": "N=3 or 4, arbitrary finite graph, J≥0. Both products are made of dot products with a single common site b.",
+      "conclusion": "The two products have nonnegative covariance. In particular C_dot≥0 for pairs sharing a site.",
+      "source_status": "public preprint theorem",
+      "subclaim": "Every T11 pair of dot products with a common endpoint",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Covers shared-site pairs even when the graph contains W₄. For equal bonds the variance bound is also immediate."
+    },
+    {
+      "id": "G11",
+      "target": "N6.dot",
+      "source_id": "tomar",
+      "locator": "Thm. 3.7",
+      "pdf_pages": [
+        12
+      ],
+      "assumptions": "N=3 and the two marked edges form a two-edge cut of a finite graph, J≥0.",
+      "conclusion": "Their covariance is nonnegative, strictly positive on a common positive-coupling cycle under the stated edge positivity.",
+      "source_status": "public preprint theorem",
+      "subclaim": "Two-edge-cut observable pair",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "The condition restricts the marked pair, even on graphs that contain W₄."
+    },
+    {
+      "id": "G12",
+      "target": "N6.dot",
+      "source_id": "tomar",
+      "locator": "Thm. 5.1",
+      "pdf_pages": [
+        18
+      ],
+      "assumptions": "S² model with each pair weight a nonzero power series in (1+t)/2 with nonnegative summable coefficients. Augmented graph excludes W₄.",
+      "conclusion": "Nonnegative scalar-product covariance. Exponential weights with J≥0 are in this class.",
+      "source_status": "public preprint theorem",
+      "subclaim": "Pair-weight generalization of Thm. 1.3",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "The larger class of interactions retains the marked-graph restriction."
+    },
+    {
+      "id": "G13",
+      "target": "N6.dot",
+      "source_id": "tomar",
+      "locator": "Thm. 5.2",
+      "pdf_pages": [
+        18
+      ],
+      "assumptions": "Same S² weight class. A subgraph Γ₀ contains both measured edges. Every Γ₀-bridge in Γ has ≤2 attachments. Add an edge between the two attachments of each two-attachment bridge. The resulting Γ₀⁺ excludes W₄.",
+      "conclusion": "Nonnegative covariance for the two marked edges, including when some attached graphs contain W₄.",
+      "source_status": "public preprint theorem",
+      "subclaim": "T11 pairs admitting the local graph decomposition",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Checking only for a W₄ minor anywhere in the full graph would miss covered cases."
+    },
+    {
+      "id": "G14",
+      "target": "N6.dot",
+      "source_id": "tomar",
+      "locator": "Thm. 1.4(i),(ii)",
+      "pdf_pages": [
+        4,
+        5
+      ],
+      "assumptions": "N=3 or 4 on P₃×Pₙ, every edge has the same coupling J≥0. The observables are two distinct actual edges.",
+      "conclusion": "Their covariance is nonnegative for all n≥1 and J≥0. It is positive for n≥3 and 0<J≤20.",
+      "source_status": "public computer-assisted preprint theorem, computational certificates not replayed",
+      "subclaim": "Uniform three-row grid edge pairs",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "No conclusion here for independently tuned couplings or general nonedge pairs. The paper distinguishes computer-assisted estimates and the conditional scope of its Lean assembly."
+    },
+    {
+      "id": "M01",
+      "target": "#4",
+      "source_id": "drury",
+      "locator": "Conj. 1.1, printed p. 285",
+      "pdf_pages": [
+        1
+      ],
+      "assumptions": "Two arbitrary complex normal n×n matrices with prescribed spectra, all dimensions. Drury writes det(A−B).",
+      "conclusion": "The conjectured region is the convex hull of ∏ⱼ(aⱼ−bσ(j)). Substitution B↦−B gives the sum convention.",
+      "source_status": "conjecture statement",
+      "subclaim": "Unrestricted Marcus–de Oliveira assertion",
+      "subclaim_verdict": "PARTIAL",
+      "target_verdict": "PARTIAL",
+      "reason": "This identifies the exact target; a conjecture statement supplies neither an affirmative proof nor a counterexample."
+    },
+    {
+      "id": "M02",
+      "target": "#4",
+      "source_id": "fiedler",
+      "locator": "Main theorem, Eq. (1), printed p. 27",
+      "pdf_pages": [
+        1
+      ],
+      "assumptions": "Both matrices Hermitian, with arbitrary real spectra including indefinite or singular matrices.",
+      "conclusion": "det(A+B) lies between the least and greatest real permutation products.",
+      "source_status": "published theorem",
+      "subclaim": "Hermitian pairs, all dimensions",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "These endpoints describe the required real convex hull. Complex normal spectra need additional arguments."
+    },
+    {
+      "id": "M03",
+      "target": "#4",
+      "source_id": "drury",
+      "locator": "Thm. 1.2, printed p. 285",
+      "pdf_pages": [
+        1
+      ],
+      "assumptions": "A is Hermitian and B is a nonreal scalar times a Hermitian matrix.",
+      "conclusion": "The determinant satisfies the conjectured convex containment.",
+      "source_status": "published theorem",
+      "subclaim": "Hermitian / scalar-Hermitian pairs",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "The sign change to the sum formulation preserves the structural condition."
+    },
+    {
+      "id": "M04",
+      "target": "#4",
+      "source_id": "drury",
+      "locator": "Cor. 1.3, printed p. 286",
+      "pdf_pages": [
+        2
+      ],
+      "assumptions": "Both matrices are normal and each spectrum is contained in a circle in C. The two circles may differ.",
+      "conclusion": "The requisite permutation convex hull contains the determinant.",
+      "source_status": "published corollary",
+      "subclaim": "Concyclic spectra and scalar multiples of unitaries",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Includes two scaled unitaries, and normal spectra translated from circles centered at zero. Generic sets of four complex numbers need not be concyclic."
+    },
+    {
+      "id": "M05",
+      "target": "#4",
+      "source_id": "shitov_moc",
+      "locator": "Thm. 10, citing Bebiano–Merikoski–da Providência and de Oliveira, printed p. 864",
+      "pdf_pages": [
+        3
+      ],
+      "assumptions": "Arbitrary complex normal pairs in dimension n≤3.",
+      "conclusion": "Unrestricted spectra in these dimensions satisfy the determinant inclusion.",
+      "source_status": "published restatement of earlier theorem",
+      "subclaim": "Every normal pair up through n=3",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Also follows over C from M04 by approximating each spectrum of at most three points by a noncollinear triple, then taking limits. Determinant and the finite hull vary continuously."
+    },
+    {
+      "id": "M06",
+      "target": "#4",
+      "source_id": "bebiano",
+      "locator": "§2, repeated-eigenvalue observation, printed p. 3",
+      "pdf_pages": [
+        3
+      ],
+      "assumptions": "All but possibly one eigenvalue of either normal matrix coincide.",
+      "conclusion": "The convex containment holds with arbitrary other normal summand.",
+      "source_status": "published limited class, elementary independent verification",
+      "subclaim": "Scalar plus a rank-one normal perturbation",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Write A=aI+c uu† in a B-eigenbasis with ‖u‖=1. Multilinearity gives det(A+B) as a convex combination with weights |uⱼ|² of the products pairing a+c with bⱼ."
+    },
+    {
+      "id": "M07",
+      "target": "#4",
+      "source_id": "bebiano",
+      "locator": "Thm. 1, printed p. 3",
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "assumptions": "One matrix positive definite Hermitian and the other skew-Hermitian.",
+      "conclusion": "The required convex containment holds.",
+      "source_status": "published theorem with proof in frozen text",
+      "subclaim": "Positive definite / skew-Hermitian pairs",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "This is contained in the class of M03. The positive definiteness assumption belongs to this version."
+    },
+    {
+      "id": "M08",
+      "target": "#4",
+      "source_id": "rodtes",
+      "locator": "Thm. 1, printed p. 128",
+      "pdf_pages": [
+        2,
+        3,
+        4
+      ],
+      "assumptions": "Arbitrary n×n complex X,Y and complex s,t. Form N(X,s) with both diagonal blocks X and both off-diagonal blocks (X−sI)†. Use the two dilations in the same block coordinates.",
+      "conclusion": "The pair N(X,s), N(Y,t) satisfies MOC in dimension 2n.",
+      "source_status": "published theorem",
+      "subclaim": "Specific matched normal dilations",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "Simultaneous unitary similarity preserves the conclusion. A dilation of a general matrix does not transfer this determinant containment back to an arbitrary pair of normal compressions."
+    },
+    {
+      "id": "M09",
+      "target": "#4",
+      "source_id": "shitov_moc",
+      "locator": "Thm. 1, printed pp. 863, 868",
+      "pdf_pages": [
+        2,
+        7
+      ],
+      "assumptions": "A,B normal, every eigenvalue of A real, and at least n−3 eigenvalues of B real counting multiplicity.",
+      "conclusion": "The determinant inclusion holds for all n under these restrictions.",
+      "source_status": "published theorem",
+      "subclaim": "One real spectrum and at most three nonreal eigenvalues of the other",
+      "subclaim_verdict": "COLLISION",
+      "target_verdict": "PARTIAL",
+      "reason": "The statement permits noncollinear spectra for B, but the spectrum of A remains real."
+    }
+  ],
+  "checks": {
+    "method": "For dimensions 3 and 4, start with I, multiply the current exact Q-basis on the left by each generator, take a rational column-space basis, discard the previous basis at each step. In dimension 3 also enumerate every word independently at the final two lengths and compute its flattened-matrix rank. Lists start at length one.",
+    "Sanz": {
+      "3": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "4": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16
+      ]
+    },
+    "Yu": {
+      "3": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "4": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "S2_log_laplace": {
+      "symbolic_t4": "-1/180",
+      "quadrature_dps": 80,
+      "fourth_derivative_over_24": "-0.0055555555555555555555555555555555555555555555555555555555555556"
+    },
+    "S2_method": "With t=|q|, S·q/t is uniform on [−1,1]. Compute log(sinh(t)/t) by SymPy, then independently integrate exp(tu)/2 and differentiate the logarithm four times at zero in 80-decimal mpmath arithmetic. The latter coefficient agrees with −1/180 within 10⁻⁷⁰."
+  },
+  "coverage_gaps": [
+    {
+      "subject": "Shitov, Annales Henri Poincaré (2026)",
+      "source_id": "shitov_journal",
+      "url": "https://link.springer.com/article/10.1007/s00023-026-01728-6",
+      "limitation": "Verified the published mathematical statement against the publisher abstract. Publisher labels the article subscription content. The full public viXra v1 is frozen separately and differs in the constant. No theorem number or proof verification attributed to the journal version."
+    },
+    {
+      "subject": "Campbell, 2002 erratum",
+      "source_id": "campbell_erratum",
+      "url": "https://link.springer.com/article/10.1007/s002200100578",
+      "limitation": "Publisher identifies the correction but provides only subscription access to the two-page text. Its reported change is attributed to Tomar §1.2. The prior theorem and its cited Lemma 1 were inspected visually in Campbell’s public complete author PDF. Tomar Appendix C provides an independent algebraic obstruction."
+    },
+    {
+      "subject": "Scope and proof review",
+      "limitation": "Selected public primary results through 2026-11-29. This is a comparison of statements and hypotheses, not a systematic novelty search or recertification of every proof. The recent Yu and Tomar results are preprints. The Tomar strip computations and Lean files were not replayed. No new extremal search or interacting numerical covariance search was performed.",
+      "url": "https://hexagonmath.org/2611.01234v1"
+    }
+  ],
+  "handoff": {
+    "agent": "01a2266a-b3fb-7e62-b6a0-b1686c6646a9",
+    "merge": "Preserve scope and (scope,id), join source_id to manifest.sources[].id. Use targets for target-level judgments; counts of public background theorems do not enter catalog hit or PDF coverage counts."
+  },
+  "prompt": {
+    "path": "external_reference_note",
+    "sha256": "d56a5e4f1fae629bb3d1e1744388daac02e1ce56a9667e3f5a4a16645a2b4635",
+    "use": "Read-only N5/N6 target. #4 comes from the workflow A request."
+  },
+  "source_manifest_sha256": "23d10793d548b8040be970db1e3bedfbed0c127f924d352833fdc1741cbe038c"
+}

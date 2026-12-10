@@ -1,0 +1,3834 @@
+[
+  {
+    "source": "revised",
+    "directory": "A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Odd-Characteristic-September-26-2026",
+    "family": "197",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/06-scalar-cellular.tex",
+        "blob": "5354c938e9be87e38693f26715f887d9650439b9",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "d4b0c77438bbc4ba53edc6829063740dce82569e",
+        "terms": [
+          "heisenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026",
+    "family": "265",
+    "candidate": "#2",
+    "rules": [
+      [
+        "gagatsos"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/05-replicas.tex",
+        "blob": "8677212573116fd4ad2beacaf74b29a08047b7b8",
+        "terms": [
+          "gagatsos"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026",
+    "family": "075",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.bib",
+        "blob": "fa54bef3ba2aa798896e4049941a2740161989cf",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "19eb1e066de921074c38beb6347bfb999ed5630d",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "d0f9efb802f969cfbccacaeb0f30b4db6f4431a0",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "README.md",
+        "blob": "add28bf469a6c4fe2bf0b2e773a79242a0c7e705",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "eef1a44caa4e49018584ae0ed08b5bb77f300264",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "6c144926c746e6bb0357c2b83af2dccdbb65c8b3",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "c78bba910a5da54fa10d8bf373883c7a2a5435d2",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/02-inputs.tex",
+        "blob": "040e8805c96d0f57f6870b5bfeb7358e1c9643f1",
+        "terms": [
+          "orthogonal",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/03-transfer.tex",
+        "blob": "5662a33c453636fece1b653e0d58ca2adf555f03",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/04-parity.tex",
+        "blob": "6e3a62fb11f40f9e7a43bb455b9e62d64f7aaf4d",
+        "terms": [
+          "covariance",
+          "gks",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "o3-particle-pole.pdf",
+        "blob": "d1432357ad41d694e0aff96b76d74c0bbd0d0199",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026",
+    "family": "271",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "76a947b2f57310359958a6f41a42d96ac7ca7a11",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "README.md",
+        "blob": "42f6a7835c9934d5ab1acb5d7dca64c5a67c0b98",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "bloch-law-heisenberg.pdf",
+        "blob": "0d62a46b36849144839154f019a4375dc9c111ff",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "ffa0f08fc063eb8a61ec988a44d42a0be0383b36",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/references.tex",
+        "blob": "cbc9e1ce60e9102e6e3fee8fdfe5f4dc91dbe358",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "aa8f7dac3b18ef0b200bc59d8349fafb03db0ca5",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026",
+    "family": "275",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026.pdf",
+        "blob": "983df0d6be0b54c38e2cd88072540bcfad0c5689",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/sections/00-introduction.tex",
+        "blob": "d7e26e2ab009efd167ae1a9b65a8f4e040cf78d3",
+        "terms": [
+          "heisenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "N1",
+    "rules": [
+      [
+        "qutrit",
+        "povm"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "qutrit"
+        ]
+      },
+      {
+        "file": "build/source/sections/introduction.tex",
+        "blob": "b88f716d0569c3ec36b8a6e3bfec1514ffdd4224",
+        "terms": [
+          "qutrit"
+        ]
+      },
+      {
+        "file": "build/source/sections/secret-key.tex",
+        "blob": "cc1fce07afc68daf517b7894225484c4d0331e68",
+        "terms": [
+          "povm"
+        ]
+      },
+      {
+        "file": "build/source/sections/transcripts.tex",
+        "blob": "6333d73fc2432f60adbaaa686109eb73f1dbc4f2",
+        "terms": [
+          "povm"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "povm",
+          "qutrit"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "N10",
+    "rules": [
+      [
+        "qutrit",
+        "povm"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "qutrit"
+        ]
+      },
+      {
+        "file": "build/source/sections/introduction.tex",
+        "blob": "b88f716d0569c3ec36b8a6e3bfec1514ffdd4224",
+        "terms": [
+          "qutrit"
+        ]
+      },
+      {
+        "file": "build/source/sections/secret-key.tex",
+        "blob": "cc1fce07afc68daf517b7894225484c4d0331e68",
+        "terms": [
+          "povm"
+        ]
+      },
+      {
+        "file": "build/source/sections/transcripts.tex",
+        "blob": "6333d73fc2432f60adbaaa686109eb73f1dbc4f2",
+        "terms": [
+          "povm"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "povm",
+          "qutrit"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "N5",
+    "rules": [
+      [
+        "kraus",
+        "words"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "kraus"
+        ]
+      },
+      {
+        "file": "build/source/sections/foundations.tex",
+        "blob": "c506b626188029b750e50a456b8c890623eb2286",
+        "terms": [
+          "kraus"
+        ]
+      },
+      {
+        "file": "build/source/sections/secret-key.tex",
+        "blob": "cc1fce07afc68daf517b7894225484c4d0331e68",
+        "terms": [
+          "words"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "kraus",
+          "words"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "#1",
+    "rules": [
+      [
+        "bound"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "bound"
+        ]
+      },
+      {
+        "file": "build/source/sections/introduction.tex",
+        "blob": "b88f716d0569c3ec36b8a6e3bfec1514ffdd4224",
+        "terms": [
+          "bound"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "bound"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "#3",
+    "rules": [
+      [
+        "ppt2"
+      ],
+      [
+        "ppt",
+        "eb",
+        "compose"
+      ],
+      [
+        "key"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "522105111e899754e967cfbad805e0b89f000962",
+        "terms": [
+          "compose",
+          "eb",
+          "key",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "README.md",
+        "blob": "f1b5fdb281c45c1d15d34fbeb112d1e020e7d4b3",
+        "terms": [
+          "key"
+        ]
+      },
+      {
+        "file": "build/source/main.tex",
+        "blob": "a4f007418af31092e921848b9cbdb77ce5b59f57",
+        "terms": [
+          "eb",
+          "key",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "build/source/sections/applications.tex",
+        "blob": "701ef3f6f74ec5e0944245bf72d7764274632e44",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/certificate.tex",
+        "blob": "ac80e5ad37b7fb31d93deedc9903da2a8a32a1b1",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/combinatorial.tex",
+        "blob": "2b02f397bb8695b0df958415ff696377622db0fa",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/foundations.tex",
+        "blob": "c506b626188029b750e50a456b8c890623eb2286",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/geometry.tex",
+        "blob": "a80b68d4fde13daf48d7a315df0b7eff97aacddf",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/introduction.tex",
+        "blob": "b88f716d0569c3ec36b8a6e3bfec1514ffdd4224",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "build/source/sections/projection.tex",
+        "blob": "31944fec6dd6c4d11888bfa3122dacb4257b6419",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "build/source/sections/transcripts.tex",
+        "blob": "6333d73fc2432f60adbaaa686109eb73f1dbc4f2",
+        "terms": [
+          "compose"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "compose",
+          "eb",
+          "key",
+          "ppt",
+          "ppt2"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026",
+    "family": "216",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.tex",
+        "blob": "07d986853ca7b9946aa5f8d213e1565e18ec200f",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "build/sections/mass.tex",
+        "blob": "0e377f7c63d769f0cb8f56b113df4714839dce5e",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "c5ad76fe47bbf035b4f9cc84bf5cf12818f13b59",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "f8d66f92c66e3e62144e548ff463f8c633ed3c73",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references-external.bib",
+        "blob": "7db1990d690797fe7b719195cb13ec59d71e1153",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references-internal.bib",
+        "blob": "186f7be40e203a18c40b05872378d21ee7f650ab",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "ea4236e850f452be7af7f762c8a6d15a22eb519d",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/02-wilson.tex",
+        "blob": "bb8200261f9bb5e0d0e995d644923a6ff4e33dbc",
+        "terms": [
+          "covariance",
+          "gks",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "exact-mass-o4.pdf",
+        "blob": "0cf194d51d500ee65ac3e81c3ce54836737d185f",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "heisenberg"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "23b19994a7c8c6a55f43cd57225a50948301bbfd",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "README.md",
+        "blob": "51ac94b173054224d1b76d3cde98f4ccdf0ee4a4",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "de6554978b5f8ef8b5002d0cbc4d9df89b743580",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "f0b7d975bf00ca3f0ca0066c611d6c2a8a988afb",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/clusters.tex",
+        "blob": "85ef3fef924c1d2a0d4bfb8a75850dc31b79bb19",
+        "terms": [
+          "covariance",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "a071a78fb550991d139cd5a61abd837f37c4e76c",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-October-6-2026",
+    "family": "232",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references/references.bib",
+        "blob": "26330865fe5d445ccd9c543d6c8864f60408cf0e",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/02-discrete.tex",
+        "blob": "2853b875624de551f0d674c78065ff9f8ffdbd75",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "3b13e66b286d341ccc6c7d2e505417c7e9f13148",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-September-25-2026",
+    "family": null,
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references/references.bib",
+        "blob": "a986943f67951bcf578545b01f60e7f61069535a",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/02-discrete.tex",
+        "blob": "347f22aac0239b3873955e7b3b2bd9a5e70e03a5",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "417ca16c720ef648c6892412fba2fc7a77c24c47",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026",
+    "family": "079",
+    "candidate": "#2",
+    "rules": [
+      [
+        "gagatsos"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/bibliography.bib",
+        "blob": "f6dbb406cb0ccee82f4b32fb581db991cccee7c3",
+        "terms": [
+          "gagatsos"
+        ]
+      },
+      {
+        "file": "build/sections/current.tex",
+        "blob": "a1089851ed66a1e9c5ebde9accd52103dac4405d",
+        "terms": [
+          "gagatsos"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "0472605895a485dd0441ada1257485d325f16f55",
+        "terms": [
+          "gagatsos"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Quenched-SLE-Universality-for-Weakly-Disordered-FK-Ising-Interfaces-October-5-2026",
+    "family": "223",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/boundary.tex",
+        "blob": "124ca8ab44dc0d77a1270b3b6174bd9980f9a206",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "quenched-fk-ising.pdf",
+        "blob": "2a6a7600252815942f50c413bf180fa4e4c42ef7",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "heisenberg"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "c41dd56b0f8c4d920cd8f41f9cf3293aa9c9af5a",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "cf746664cab29b8c7b25e3de7a87dc0094a4cb5a",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/introduction.tex",
+        "blob": "eb594f3360029ef492ebbe8f8e41984d90c4db00",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/preliminary.tex",
+        "blob": "a496bb8e87cf5346418236f38b042196a2b7a3e4",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "183a4c262dd64ddcfad7a10c356e7dd852a8b674",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Spontaneous-magnetization-in-the-quantum-Heisenberg-ferromagnet-September-24-2026",
+    "family": "271",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "735f2ef012cf14562270ad43ffbefc5aa308c2d7",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "README.md",
+        "blob": "e84028f66989ee9a710a10ee250ae02ce30ac72c",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/main.tex",
+        "blob": "2baa0d9d25fd2b0a8d5a5eecd36aba614a63cfc9",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/references.bib",
+        "blob": "6c924efa883783db6209da290e786cdfe4f546d2",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/sections/00-introduction.tex",
+        "blob": "c10ca2f30d7257a1f82d10cd59c053d81756cf33",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/sections/01-loops.tex",
+        "blob": "da16553c5d030d694b4120889ea49fa5c0fcb562",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/sections/07-kms.tex",
+        "blob": "88ff35451c040139058984a1090c46bec847082c",
+        "terms": [
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "873eae3fa2a84abc7ba6cd2cb2821958ae5b1ac2",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026",
+    "family": "229",
+    "candidate": "N6",
+    "rules": [
+      [
+        "orthogonal",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "94b2e2cb3d0bce37cb158354993f54fa106d99a7",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "README.md",
+        "blob": "2532dbadae1695235e7536a9b7e791dece068cb4",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "1b9d62bbe0c2911bc819ebc8ab47f74dbafbe01c",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "78d6055e91c5855af28d8fb03a643de96b010921",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "build/sections/06-finite-verification.tex",
+        "blob": "5ee061817e9d700fd4c7bace91a72a5b0f9e9219",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "four-state-potts.pdf",
+        "blob": "4a1441f84a34affc6b27127da537c93b74793b76",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "verification/checks/README.txt",
+        "blob": "a974f647b94df5abcddeb1b4e67cbd58649a1e67",
+        "terms": [
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "heisenberg"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "ad5b31d966f11f0f7ab271f8de321e1626f8999f",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "README.md",
+        "blob": "2aada8220a389adee853bf4643402873cbbb2ac0",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "6d0c351e45ab681ada709085e036878f96d3ff01",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "83176b5b911a18fbe8660f3b4b3c5b7f74e78760",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/continuum.tex",
+        "blob": "84a449ff625fbe1fa8977231958d537d2647698e",
+        "terms": [
+          "orthogonal",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/fields.tex",
+        "blob": "15b9178589a45be3d40dd17247b6443dfd072787",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/history.tex",
+        "blob": "83dc5ca515bd457ce2e39a65b9daa816716f2277",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/introduction.tex",
+        "blob": "9311c710b54b4e3ec4a884829e1f11b04bcc61de",
+        "terms": [
+          "orthogonal",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/method-history.tex",
+        "blob": "2b3f48a5eb5d40d5ef7084137a38395abcc8ccad",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "build/sections/os.tex",
+        "blob": "78e182e1338ad3bc63048590f0b2305d59735498",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/preliminary.tex",
+        "blob": "a5413a3f43a0080c82b7af91bc91462aef2ebc70",
+        "terms": [
+          "covariance",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/rg.tex",
+        "blob": "ce19c7492b3d447a0afa0ad17aa03c6d3a0e8573",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/setup.tex",
+        "blob": "97322c7e7e9fcf17c42862b4928011e7b3bd3b69",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/sources.tex",
+        "blob": "5a7a329d993d9699a4a74bf6b0def5365739119b",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/uniqueness.tex",
+        "blob": "6b8d8dbfab1fc2f56831e1813fcd13ec84e68990",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/volume.tex",
+        "blob": "d9474ce109b8adb961215ad65470612b016e6007",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "massive-continuum-o3.pdf",
+        "blob": "1261b085f7c8222d09667e9cc9fa30f23a6d80e5",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026",
+    "family": "216",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/bibliography.tex",
+        "blob": "45e75f38abdf02d74e0de25c40530d2d989347cb",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "9c1bc002c5aa4dae1820656e14a96947ffe81527",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-entropy-photon-number-inequality-September-24-2026",
+    "family": "273",
+    "candidate": "#2",
+    "rules": [
+      [
+        "gagatsos"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.tex",
+        "blob": "9127dd00f30d58aa9bfe6af3c1579d62fee739f0",
+        "terms": [
+          "gagatsos"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "1eef458bcd5ec2f502d308540722999683096a14",
+        "terms": [
+          "gagatsos"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-first-lattice-correction-to-Blochs-law-October-5-2026",
+    "family": "271",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "82d19a979d24d2a18c4eb2277dc823e3a4eb760a",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "056f721c25709a59bd83b4bac1a45ff777c8eae1",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/references.tex",
+        "blob": "5640bbe6210f776eb9d06ac2a00c977ea3acf484",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "61486069f8ff8ed104baae5946c9be8e00011987",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "first-lattice-correction-bloch-law.pdf",
+        "blob": "3c95b379f08308914e7971ba05305cab233fc767",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026",
+    "family": "233",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "0d172971c9cd9ed884612c107e0e2d9e02b0b275",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "ec4b3f974dc288d7998ea2cb24a2ed0d26d18c80",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "build/sections/02-model.tex",
+        "blob": "40fc1ee53e04098afcd7bd789d9109c02041b26c",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "build/sections/03-spatial.tex",
+        "blob": "ab155546f1c3e27eca3b9e46277606e1ff6c383b",
+        "terms": [
+          "covariance",
+          "gks"
+        ]
+      },
+      {
+        "file": "main.pdf",
+        "blob": "f7712daa289f286fa85457e696cd0a722793b84b",
+        "terms": [
+          "covariance",
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-September-25-2026",
+    "family": null,
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/03-spatial.tex",
+        "blob": "17f529f3727babb934aed1801d297da340a198b8",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "main.pdf",
+        "blob": "1958b53f9bf31e2542623f87324612d860854728",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-periodic-spin-one-Haldane-gap-September-24-2026",
+    "family": "268",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/introduction.tex",
+        "blob": "1f1fcfc19bf92edcdcbe16c39928bc8da33678df",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "295e30d16bdddec53efe94e9d15afc37b372f8dc",
+        "terms": [
+          "heisenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-sharp-exponential-rate-of-singularity-for-symmetric-Bernoulli-matrices-October-3-2026",
+    "family": "239",
+    "candidate": "N5",
+    "rules": [
+      [
+        "wielandt"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.tex",
+        "blob": "27319b3ac941f1d982cf2de6291545bf904b07f1",
+        "terms": [
+          "wielandt"
+        ]
+      },
+      {
+        "file": "build/sections/05-typical-matrices.tex",
+        "blob": "63958000346a8830364f6f592bf5f734b1207857",
+        "terms": [
+          "wielandt"
+        ]
+      },
+      {
+        "file": "symmetric-bernoulli-singularity.pdf",
+        "blob": "0ac711e1288692cf0570bbd3454952e940001890",
+        "terms": [
+          "wielandt"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026",
+    "family": "239",
+    "candidate": "N5",
+    "rules": [
+      [
+        "wielandt"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "biased-symmetric-sign-singularity.pdf",
+        "blob": "eee962786e88766a64434d69dee9f5a7522e35c0",
+        "terms": [
+          "wielandt"
+        ]
+      },
+      {
+        "file": "build/references.tex",
+        "blob": "b0b5d999e1e2b7ef99cebc24cf14b053ddd5d5da",
+        "terms": [
+          "wielandt"
+        ]
+      },
+      {
+        "file": "build/sections/05-pairings.tex",
+        "blob": "75e5afe39a10efeb0b5c3d38a5f67079f866ef08",
+        "terms": [
+          "wielandt"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "The-spherical-magnetization-law-for-the-three-dimensional-quantum-Heisenberg-ferromagnet-October-5-2026",
+    "family": "271",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "AGENT_NOTES.md",
+        "blob": "797a9397080b808f99328f60f702b2b9deb3f763",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "README.md",
+        "blob": "9788d9761bea3504407734775e87fba801a340cb",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "4842a2895a794b8abf327266dc75b7328ba31af6",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "066fe32fe72cfd19080f382ab60a4997ca2535d2",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "055b0544f8ba1df241b4fba62b3e55b19c9ba703",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/07-pressure.tex",
+        "blob": "3cc27e3a6aa64f01c6e4dc064faab5b520542eec",
+        "terms": [
+          "covariance",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "spherical-magnetization.pdf",
+        "blob": "8c858d193d7baf92987eb04f7ddef3f88c1225e9",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "revised",
+    "directory": "Universality-of-critical-quench-autocorrelations-in-the-Sherrington-Kirkpatrick-model-October-5-2026",
+    "family": "227",
+    "candidate": "N3",
+    "rules": [
+      [
+        "poiseuille"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.bib",
+        "blob": "f8926ae0d00bba647de3262c9e724fce8509936c",
+        "terms": [
+          "poiseuille"
+        ]
+      },
+      {
+        "file": "main.pdf",
+        "blob": "770df7b639bf2c913dc69036f2c57a952496439c",
+        "terms": [
+          "poiseuille"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Odd-Characteristic-September-26-2026",
+    "family": "197",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/06-scalar-cellular.tex",
+        "blob": "5354c938e9be87e38693f26715f887d9650439b9",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "d4b0c77438bbc4ba53edc6829063740dce82569e",
+        "terms": [
+          "heisenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026",
+    "family": "265",
+    "candidate": "#2",
+    "rules": [
+      [
+        "gagatsos"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/05-replicas.tex",
+        "blob": "8677212573116fd4ad2beacaf74b29a08047b7b8",
+        "terms": [
+          "gagatsos"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026",
+    "family": "075",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.bib",
+        "blob": "fa54bef3ba2aa798896e4049941a2740161989cf",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "19eb1e066de921074c38beb6347bfb999ed5630d",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "README.md",
+        "blob": "add28bf469a6c4fe2bf0b2e773a79242a0c7e705",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "eef1a44caa4e49018584ae0ed08b5bb77f300264",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "6c144926c746e6bb0357c2b83af2dccdbb65c8b3",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "c78bba910a5da54fa10d8bf373883c7a2a5435d2",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/02-inputs.tex",
+        "blob": "040e8805c96d0f57f6870b5bfeb7358e1c9643f1",
+        "terms": [
+          "orthogonal",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/03-transfer.tex",
+        "blob": "5662a33c453636fece1b653e0d58ca2adf555f03",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/04-parity.tex",
+        "blob": "6e3a62fb11f40f9e7a43bb455b9e62d64f7aaf4d",
+        "terms": [
+          "covariance",
+          "gks",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "o3-particle-pole.pdf",
+        "blob": "d1432357ad41d694e0aff96b76d74c0bbd0d0199",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026",
+    "family": "271",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "README.md",
+        "blob": "42f6a7835c9934d5ab1acb5d7dca64c5a67c0b98",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "bloch-law-heisenberg.pdf",
+        "blob": "0d62a46b36849144839154f019a4375dc9c111ff",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "ffa0f08fc063eb8a61ec988a44d42a0be0383b36",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/references.tex",
+        "blob": "cbc9e1ce60e9102e6e3fee8fdfe5f4dc91dbe358",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "aa8f7dac3b18ef0b200bc59d8349fafb03db0ca5",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026",
+    "family": "275",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026.pdf",
+        "blob": "983df0d6be0b54c38e2cd88072540bcfad0c5689",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/sections/00-introduction.tex",
+        "blob": "d7e26e2ab009efd167ae1a9b65a8f4e040cf78d3",
+        "terms": [
+          "heisenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "N1",
+    "rules": [
+      [
+        "qutrit",
+        "povm"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "qutrit"
+        ]
+      },
+      {
+        "file": "build/source/sections/introduction.tex",
+        "blob": "b88f716d0569c3ec36b8a6e3bfec1514ffdd4224",
+        "terms": [
+          "qutrit"
+        ]
+      },
+      {
+        "file": "build/source/sections/secret-key.tex",
+        "blob": "cc1fce07afc68daf517b7894225484c4d0331e68",
+        "terms": [
+          "povm"
+        ]
+      },
+      {
+        "file": "build/source/sections/transcripts.tex",
+        "blob": "6333d73fc2432f60adbaaa686109eb73f1dbc4f2",
+        "terms": [
+          "povm"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "povm",
+          "qutrit"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "N10",
+    "rules": [
+      [
+        "qutrit",
+        "povm"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "qutrit"
+        ]
+      },
+      {
+        "file": "build/source/sections/introduction.tex",
+        "blob": "b88f716d0569c3ec36b8a6e3bfec1514ffdd4224",
+        "terms": [
+          "qutrit"
+        ]
+      },
+      {
+        "file": "build/source/sections/secret-key.tex",
+        "blob": "cc1fce07afc68daf517b7894225484c4d0331e68",
+        "terms": [
+          "povm"
+        ]
+      },
+      {
+        "file": "build/source/sections/transcripts.tex",
+        "blob": "6333d73fc2432f60adbaaa686109eb73f1dbc4f2",
+        "terms": [
+          "povm"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "povm",
+          "qutrit"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "N5",
+    "rules": [
+      [
+        "kraus",
+        "words"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "kraus"
+        ]
+      },
+      {
+        "file": "build/source/sections/foundations.tex",
+        "blob": "c506b626188029b750e50a456b8c890623eb2286",
+        "terms": [
+          "kraus"
+        ]
+      },
+      {
+        "file": "build/source/sections/secret-key.tex",
+        "blob": "cc1fce07afc68daf517b7894225484c4d0331e68",
+        "terms": [
+          "words"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "kraus",
+          "words"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "#1",
+    "rules": [
+      [
+        "bound"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "bound"
+        ]
+      },
+      {
+        "file": "build/source/sections/introduction.tex",
+        "blob": "b88f716d0569c3ec36b8a6e3bfec1514ffdd4224",
+        "terms": [
+          "bound"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "bound"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026",
+    "family": "272",
+    "candidate": "#3",
+    "rules": [
+      [
+        "ppt2"
+      ],
+      [
+        "ppt",
+        "eb",
+        "compose"
+      ],
+      [
+        "key"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "README.md",
+        "blob": "f1b5fdb281c45c1d15d34fbeb112d1e020e7d4b3",
+        "terms": [
+          "key"
+        ]
+      },
+      {
+        "file": "build/source/main.tex",
+        "blob": "a4f007418af31092e921848b9cbdb77ce5b59f57",
+        "terms": [
+          "eb",
+          "key",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "build/source/references.tex",
+        "blob": "1d560842865768cca7f49dcdd17ad37ea1011a26",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "build/source/sections/applications.tex",
+        "blob": "701ef3f6f74ec5e0944245bf72d7764274632e44",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/certificate.tex",
+        "blob": "ac80e5ad37b7fb31d93deedc9903da2a8a32a1b1",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/combinatorial.tex",
+        "blob": "2b02f397bb8695b0df958415ff696377622db0fa",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/foundations.tex",
+        "blob": "c506b626188029b750e50a456b8c890623eb2286",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/geometry.tex",
+        "blob": "a80b68d4fde13daf48d7a315df0b7eff97aacddf",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt"
+        ]
+      },
+      {
+        "file": "build/source/sections/introduction.tex",
+        "blob": "b88f716d0569c3ec36b8a6e3bfec1514ffdd4224",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "build/source/sections/projection.tex",
+        "blob": "31944fec6dd6c4d11888bfa3122dacb4257b6419",
+        "terms": [
+          "compose",
+          "eb",
+          "ppt",
+          "ppt2"
+        ]
+      },
+      {
+        "file": "build/source/sections/transcripts.tex",
+        "blob": "6333d73fc2432f60adbaaa686109eb73f1dbc4f2",
+        "terms": [
+          "compose"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "481f3b28b051f7aecee8d7641ac2635a9e7e85a1",
+        "terms": [
+          "compose",
+          "eb",
+          "key",
+          "ppt",
+          "ppt2"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026",
+    "family": "216",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.tex",
+        "blob": "07d986853ca7b9946aa5f8d213e1565e18ec200f",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "build/sections/mass.tex",
+        "blob": "0e377f7c63d769f0cb8f56b113df4714839dce5e",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "c5ad76fe47bbf035b4f9cc84bf5cf12818f13b59",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references-external.bib",
+        "blob": "7db1990d690797fe7b719195cb13ec59d71e1153",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references-internal.bib",
+        "blob": "186f7be40e203a18c40b05872378d21ee7f650ab",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "ea4236e850f452be7af7f762c8a6d15a22eb519d",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/02-wilson.tex",
+        "blob": "bb8200261f9bb5e0d0e995d644923a6ff4e33dbc",
+        "terms": [
+          "covariance",
+          "gks",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "exact-mass-o4.pdf",
+        "blob": "0cf194d51d500ee65ac3e81c3ce54836737d185f",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "heisenberg"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "README.md",
+        "blob": "51ac94b173054224d1b76d3cde98f4ccdf0ee4a4",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "de6554978b5f8ef8b5002d0cbc4d9df89b743580",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "f0b7d975bf00ca3f0ca0066c611d6c2a8a988afb",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/clusters.tex",
+        "blob": "85ef3fef924c1d2a0d4bfb8a75850dc31b79bb19",
+        "terms": [
+          "covariance",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "a071a78fb550991d139cd5a61abd837f37c4e76c",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-October-6-2026",
+    "family": "232",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references/references.bib",
+        "blob": "26330865fe5d445ccd9c543d6c8864f60408cf0e",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/02-discrete.tex",
+        "blob": "2853b875624de551f0d674c78065ff9f8ffdbd75",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "3b13e66b286d341ccc6c7d2e505417c7e9f13148",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Gaussian-free-field-limits-of-weighted-integer-Lipschitz-heights-September-25-2026",
+    "family": null,
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references/references.bib",
+        "blob": "a986943f67951bcf578545b01f60e7f61069535a",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/02-discrete.tex",
+        "blob": "347f22aac0239b3873955e7b3b2bd9a5e70e03a5",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "417ca16c720ef648c6892412fba2fc7a77c24c47",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026",
+    "family": "079",
+    "candidate": "#2",
+    "rules": [
+      [
+        "gagatsos"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/bibliography.bib",
+        "blob": "f6dbb406cb0ccee82f4b32fb581db991cccee7c3",
+        "terms": [
+          "gagatsos"
+        ]
+      },
+      {
+        "file": "build/sections/current.tex",
+        "blob": "a1089851ed66a1e9c5ebde9accd52103dac4405d",
+        "terms": [
+          "gagatsos"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "0472605895a485dd0441ada1257485d325f16f55",
+        "terms": [
+          "gagatsos"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Quenched-SLE-Universality-for-Weakly-Disordered-FK-Ising-Interfaces-October-5-2026",
+    "family": "223",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/boundary.tex",
+        "blob": "124ca8ab44dc0d77a1270b3b6174bd9980f9a206",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "quenched-fk-ising.pdf",
+        "blob": "2a6a7600252815942f50c413bf180fa4e4c42ef7",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "heisenberg"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.bib",
+        "blob": "cf746664cab29b8c7b25e3de7a87dc0094a4cb5a",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/introduction.tex",
+        "blob": "eb594f3360029ef492ebbe8f8e41984d90c4db00",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/preliminary.tex",
+        "blob": "a496bb8e87cf5346418236f38b042196a2b7a3e4",
+        "terms": [
+          "covariance",
+          "gks",
+          "orthogonal",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "183a4c262dd64ddcfad7a10c356e7dd852a8b674",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Spontaneous-magnetization-in-the-quantum-Heisenberg-ferromagnet-September-24-2026",
+    "family": "271",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "README.md",
+        "blob": "e84028f66989ee9a710a10ee250ae02ce30ac72c",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/main.tex",
+        "blob": "2baa0d9d25fd2b0a8d5a5eecd36aba614a63cfc9",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/references.bib",
+        "blob": "6c924efa883783db6209da290e786cdfe4f546d2",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/sections/00-introduction.tex",
+        "blob": "c10ca2f30d7257a1f82d10cd59c053d81756cf33",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/sections/01-loops.tex",
+        "blob": "da16553c5d030d694b4120889ea49fa5c0fcb562",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/source/sections/07-kms.tex",
+        "blob": "88ff35451c040139058984a1090c46bec847082c",
+        "terms": [
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "873eae3fa2a84abc7ba6cd2cb2821958ae5b1ac2",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026",
+    "family": "229",
+    "candidate": "N6",
+    "rules": [
+      [
+        "orthogonal",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "README.md",
+        "blob": "2532dbadae1695235e7536a9b7e791dece068cb4",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "1b9d62bbe0c2911bc819ebc8ab47f74dbafbe01c",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "78d6055e91c5855af28d8fb03a643de96b010921",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "build/sections/06-finite-verification.tex",
+        "blob": "5ee061817e9d700fd4c7bace91a72a5b0f9e9219",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "four-state-potts.pdf",
+        "blob": "4a1441f84a34affc6b27127da537c93b74793b76",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "verification/checks/README.txt",
+        "blob": "a974f647b94df5abcddeb1b4e67cbd58649a1e67",
+        "terms": [
+          "orthogonal"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026",
+    "family": "215",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ],
+      [
+        "heisenberg"
+      ],
+      [
+        "orthogonal",
+        "covariance"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "README.md",
+        "blob": "2aada8220a389adee853bf4643402873cbbb2ac0",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "6d0c351e45ab681ada709085e036878f96d3ff01",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "83176b5b911a18fbe8660f3b4b3c5b7f74e78760",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/continuum.tex",
+        "blob": "84a449ff625fbe1fa8977231958d537d2647698e",
+        "terms": [
+          "orthogonal",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/fields.tex",
+        "blob": "15b9178589a45be3d40dd17247b6443dfd072787",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/history.tex",
+        "blob": "83dc5ca515bd457ce2e39a65b9daa816716f2277",
+        "terms": [
+          "covariance",
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/introduction.tex",
+        "blob": "9311c710b54b4e3ec4a884829e1f11b04bcc61de",
+        "terms": [
+          "orthogonal",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/method-history.tex",
+        "blob": "2b3f48a5eb5d40d5ef7084137a38395abcc8ccad",
+        "terms": [
+          "covariance"
+        ]
+      },
+      {
+        "file": "build/sections/os.tex",
+        "blob": "78e182e1338ad3bc63048590f0b2305d59735498",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/preliminary.tex",
+        "blob": "a5413a3f43a0080c82b7af91bc91462aef2ebc70",
+        "terms": [
+          "covariance",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/rg.tex",
+        "blob": "ce19c7492b3d447a0afa0ad17aa03c6d3a0e8573",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/setup.tex",
+        "blob": "97322c7e7e9fcf17c42862b4928011e7b3bd3b69",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/sources.tex",
+        "blob": "5a7a329d993d9699a4a74bf6b0def5365739119b",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/uniqueness.tex",
+        "blob": "6b8d8dbfab1fc2f56831e1813fcd13ec84e68990",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "build/sections/volume.tex",
+        "blob": "d9474ce109b8adb961215ad65470612b016e6007",
+        "terms": [
+          "orthogonal"
+        ]
+      },
+      {
+        "file": "massive-continuum-o3.pdf",
+        "blob": "1261b085f7c8222d09667e9cc9fa30f23a6d80e5",
+        "terms": [
+          "covariance",
+          "gks",
+          "heisenberg",
+          "orthogonal",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026",
+    "family": "216",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/bibliography.tex",
+        "blob": "45e75f38abdf02d74e0de25c40530d2d989347cb",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "9c1bc002c5aa4dae1820656e14a96947ffe81527",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-entropy-photon-number-inequality-September-24-2026",
+    "family": "273",
+    "candidate": "#2",
+    "rules": [
+      [
+        "gagatsos"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.tex",
+        "blob": "9127dd00f30d58aa9bfe6af3c1579d62fee739f0",
+        "terms": [
+          "gagatsos"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "1eef458bcd5ec2f502d308540722999683096a14",
+        "terms": [
+          "gagatsos"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-first-lattice-correction-to-Blochs-law-October-5-2026",
+    "family": "271",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/main.tex",
+        "blob": "056f721c25709a59bd83b4bac1a45ff777c8eae1",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/references.tex",
+        "blob": "5640bbe6210f776eb9d06ac2a00c977ea3acf484",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "61486069f8ff8ed104baae5946c9be8e00011987",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "first-lattice-correction-bloch-law.pdf",
+        "blob": "3c95b379f08308914e7971ba05305cab233fc767",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-October-6-2026",
+    "family": "233",
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/03-spatial.tex",
+        "blob": "ab155546f1c3e27eca3b9e46277606e1ff6c383b",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "main.pdf",
+        "blob": "f7712daa289f286fa85457e696cd0a722793b84b",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-joint-scaling-limit-of-critical-Ashkin-Teller-currents-September-25-2026",
+    "family": null,
+    "candidate": "N6",
+    "rules": [
+      [
+        "gks"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/sections/03-spatial.tex",
+        "blob": "17f529f3727babb934aed1801d297da340a198b8",
+        "terms": [
+          "gks"
+        ]
+      },
+      {
+        "file": "main.pdf",
+        "blob": "1958b53f9bf31e2542623f87324612d860854728",
+        "terms": [
+          "gks"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-periodic-spin-one-Haldane-gap-September-24-2026",
+    "family": "268",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/introduction.tex",
+        "blob": "1f1fcfc19bf92edcdcbe16c39928bc8da33678df",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "paper.pdf",
+        "blob": "295e30d16bdddec53efe94e9d15afc37b372f8dc",
+        "terms": [
+          "heisenberg"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-sharp-exponential-rate-of-singularity-for-symmetric-Bernoulli-matrices-October-3-2026",
+    "family": "239",
+    "candidate": "N5",
+    "rules": [
+      [
+        "wielandt"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.tex",
+        "blob": "27319b3ac941f1d982cf2de6291545bf904b07f1",
+        "terms": [
+          "wielandt"
+        ]
+      },
+      {
+        "file": "build/sections/05-typical-matrices.tex",
+        "blob": "63958000346a8830364f6f592bf5f734b1207857",
+        "terms": [
+          "wielandt"
+        ]
+      },
+      {
+        "file": "symmetric-bernoulli-singularity.pdf",
+        "blob": "0ac711e1288692cf0570bbd3454952e940001890",
+        "terms": [
+          "wielandt"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026",
+    "family": "239",
+    "candidate": "N5",
+    "rules": [
+      [
+        "wielandt"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "biased-symmetric-sign-singularity.pdf",
+        "blob": "eee962786e88766a64434d69dee9f5a7522e35c0",
+        "terms": [
+          "wielandt"
+        ]
+      },
+      {
+        "file": "build/references.tex",
+        "blob": "b0b5d999e1e2b7ef99cebc24cf14b053ddd5d5da",
+        "terms": [
+          "wielandt"
+        ]
+      },
+      {
+        "file": "build/sections/05-pairings.tex",
+        "blob": "75e5afe39a10efeb0b5c3d38a5f67079f866ef08",
+        "terms": [
+          "wielandt"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "The-spherical-magnetization-law-for-the-three-dimensional-quantum-Heisenberg-ferromagnet-October-5-2026",
+    "family": "271",
+    "candidate": "N6",
+    "rules": [
+      [
+        "heisenberg"
+      ],
+      [
+        "spin_dot",
+        "covariance"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "README.md",
+        "blob": "9788d9761bea3504407734775e87fba801a340cb",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/main.tex",
+        "blob": "4842a2895a794b8abf327266dc75b7328ba31af6",
+        "terms": [
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/references.bib",
+        "blob": "066fe32fe72cfd19080f382ab60a4997ca2535d2",
+        "terms": [
+          "covariance",
+          "heisenberg"
+        ]
+      },
+      {
+        "file": "build/sections/01-introduction.tex",
+        "blob": "055b0544f8ba1df241b4fba62b3e55b19c9ba703",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "build/sections/07-pressure.tex",
+        "blob": "3cc27e3a6aa64f01c6e4dc064faab5b520542eec",
+        "terms": [
+          "covariance",
+          "spin_dot"
+        ]
+      },
+      {
+        "file": "spherical-magnetization.pdf",
+        "blob": "8c858d193d7baf92987eb04f7ddef3f88c1225e9",
+        "terms": [
+          "covariance",
+          "heisenberg",
+          "spin_dot"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "upstream",
+    "directory": "Universality-of-critical-quench-autocorrelations-in-the-Sherrington-Kirkpatrick-model-October-5-2026",
+    "family": "227",
+    "candidate": "N3",
+    "rules": [
+      [
+        "poiseuille"
+      ]
+    ],
+    "signals": [
+      {
+        "file": "build/references.bib",
+        "blob": "f8926ae0d00bba647de3262c9e724fce8509936c",
+        "terms": [
+          "poiseuille"
+        ]
+      },
+      {
+        "file": "main.pdf",
+        "blob": "770df7b639bf2c913dc69036f2c57a952496439c",
+        "terms": [
+          "poiseuille"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2512.21848v2",
+    "family": null,
+    "candidate": "N1",
+    "rules": [
+      [
+        "qutrit",
+        "steer"
+      ],
+      [
+        "isotropic",
+        "steer"
+      ],
+      [
+        "visibility",
+        "steer"
+      ],
+      [
+        "qutrit",
+        "povm"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2512.21848v2",
+        "url": "https://arxiv.org/src/2512.21848v2",
+        "archive_sha256": "3d37848efaa51e8351ba0bb50e2b42b69cd5a3c3914d6484bf7d35464d25856b",
+        "member": "main.tex",
+        "tex_sha256": "d14275133e22f9762eb934d6d2dfcaf251006764ffaa91433ffe09520c35cec7",
+        "file": "inputs/catalog_related/2512.21848v2.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "main.tex",
+        "sha256": "d14275133e22f9762eb934d6d2dfcaf251006764ffaa91433ffe09520c35cec7",
+        "screened": true,
+        "terms": [
+          "compose",
+          "isotropic",
+          "povm",
+          "qutrit",
+          "steer",
+          "visibility",
+          "werner"
+        ]
+      },
+      {
+        "member": "References.bib",
+        "sha256": "fff5da6961f20b4ac318365d65a11a5c3fa7e2e4a17c85a67a1bd42b57de661f",
+        "screened": true,
+        "terms": [
+          "povm",
+          "qutrit",
+          "steer",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2512.21848v2",
+    "family": null,
+    "candidate": "N10",
+    "rules": [
+      [
+        "werner"
+      ],
+      [
+        "qutrit",
+        "steer"
+      ],
+      [
+        "qutrit",
+        "povm"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2512.21848v2",
+        "url": "https://arxiv.org/src/2512.21848v2",
+        "archive_sha256": "3d37848efaa51e8351ba0bb50e2b42b69cd5a3c3914d6484bf7d35464d25856b",
+        "member": "main.tex",
+        "tex_sha256": "d14275133e22f9762eb934d6d2dfcaf251006764ffaa91433ffe09520c35cec7",
+        "file": "inputs/catalog_related/2512.21848v2.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "main.tex",
+        "sha256": "d14275133e22f9762eb934d6d2dfcaf251006764ffaa91433ffe09520c35cec7",
+        "screened": true,
+        "terms": [
+          "compose",
+          "isotropic",
+          "povm",
+          "qutrit",
+          "steer",
+          "visibility",
+          "werner"
+        ]
+      },
+      {
+        "member": "References.bib",
+        "sha256": "fff5da6961f20b4ac318365d65a11a5c3fa7e2e4a17c85a67a1bd42b57de661f",
+        "screened": true,
+        "terms": [
+          "povm",
+          "qutrit",
+          "steer",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2607.21265v1",
+    "family": null,
+    "candidate": "N3",
+    "rules": [
+      [
+        "poiseuille"
+      ],
+      [
+        "parabola",
+        "reynolds"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2607.21265v1",
+        "url": "https://arxiv.org/src/2607.21265v1",
+        "archive_sha256": "7dc6b17e5f3e2fdd0e52db06a0b786456c4ca3ce139b95dfa2498b1cab2ef03c",
+        "member": "neutral_curve.tex",
+        "tex_sha256": "1a7acbebbcebe19f67b0fe7cac63fd7506d673117351ff23addd33df6c8d9191",
+        "file": "inputs/catalog_related/2607.21265v1.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "neutral_curve.tex",
+        "sha256": "1a7acbebbcebe19f67b0fe7cac63fd7506d673117351ff23addd33df6c8d9191",
+        "screened": true,
+        "terms": [
+          "compose",
+          "parabola",
+          "poiseuille",
+          "renyi",
+          "reynolds"
+        ]
+      },
+      {
+        "member": "references.bib",
+        "sha256": "133854094354cab6a3af49f00e3d606fe5015dc1c55ccd19ea24b4d4b9153872",
+        "screened": true,
+        "terms": [
+          "poiseuille"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2611.30969v1",
+    "family": null,
+    "candidate": "#2",
+    "rules": [
+      [
+        "gagatsos"
+      ],
+      [
+        "wigner",
+        "renyi"
+      ],
+      [
+        "husimi_root",
+        "wigner"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2611.30969v1",
+        "url": "https://arxiv.org/src/2611.30969v1",
+        "archive_sha256": "8ef703b9b8086089b04ee15d91533ad04ac8e7435f1d9d19affacf9cb10afa64",
+        "member": "main.tex",
+        "tex_sha256": "71f26e26eddaa6e7c11c8624b07d2be1bf0ecb3ef72aff89d224884a13452e93",
+        "file": "inputs/catalog_related/2611.30969v1.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "main.tex",
+        "sha256": "71f26e26eddaa6e7c11c8624b07d2be1bf0ecb3ef72aff89d224884a13452e93",
+        "screened": true,
+        "terms": [
+          "compose",
+          "gagatsos",
+          "husimi_root",
+          "renyi",
+          "wigner"
+        ]
+      },
+      {
+        "member": "refs.bib",
+        "sha256": "27dccd2d7858c8ef352b3cb6c1d283bb583218c60915bebe7421b00b5527dc4d",
+        "screened": true,
+        "terms": [
+          "gagatsos"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2611.34921v1",
+    "family": null,
+    "candidate": "N10",
+    "rules": [
+      [
+        "werner"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2611.34921v1",
+        "url": "https://arxiv.org/src/2611.34921v1",
+        "archive_sha256": "6a1c49f0563dff103de17bfd86cd9b2e56e3b0db3a97b0e280707b2836a60f7c",
+        "member": "paper.tex",
+        "tex_sha256": "56efbdf9de4cb86b331243630b83c9e5adbf1a107b39ceafea4f5dbbf6da7d35",
+        "file": "inputs/catalog_related/2611.34921v1.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "paper.bbl",
+        "sha256": "9732bdf4b9b1bbf2181ff6010875e68e8f89ca98dbe8d27c44720c952309d16f",
+        "screened": true,
+        "terms": [
+          "bound",
+          "distill",
+          "key",
+          "npt",
+          "tensor",
+          "werner"
+        ]
+      },
+      {
+        "member": "paper.tex",
+        "sha256": "56efbdf9de4cb86b331243630b83c9e5adbf1a107b39ceafea4f5dbbf6da7d35",
+        "screened": true,
+        "terms": [
+          "bound",
+          "distill",
+          "kraus",
+          "npt",
+          "ppt",
+          "tensor",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2611.34921v1",
+    "family": null,
+    "candidate": "#1",
+    "rules": [
+      [
+        "bound"
+      ],
+      [
+        "npt",
+        "distill"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2611.34921v1",
+        "url": "https://arxiv.org/src/2611.34921v1",
+        "archive_sha256": "6a1c49f0563dff103de17bfd86cd9b2e56e3b0db3a97b0e280707b2836a60f7c",
+        "member": "paper.tex",
+        "tex_sha256": "56efbdf9de4cb86b331243630b83c9e5adbf1a107b39ceafea4f5dbbf6da7d35",
+        "file": "inputs/catalog_related/2611.34921v1.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "paper.bbl",
+        "sha256": "9732bdf4b9b1bbf2181ff6010875e68e8f89ca98dbe8d27c44720c952309d16f",
+        "screened": true,
+        "terms": [
+          "bound",
+          "distill",
+          "key",
+          "npt",
+          "tensor",
+          "werner"
+        ]
+      },
+      {
+        "member": "paper.tex",
+        "sha256": "56efbdf9de4cb86b331243630b83c9e5adbf1a107b39ceafea4f5dbbf6da7d35",
+        "screened": true,
+        "terms": [
+          "bound",
+          "distill",
+          "kraus",
+          "npt",
+          "ppt",
+          "tensor",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2611.34921v1",
+    "family": null,
+    "candidate": "#3",
+    "rules": [
+      [
+        "key"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2611.34921v1",
+        "url": "https://arxiv.org/src/2611.34921v1",
+        "archive_sha256": "6a1c49f0563dff103de17bfd86cd9b2e56e3b0db3a97b0e280707b2836a60f7c",
+        "member": "paper.tex",
+        "tex_sha256": "56efbdf9de4cb86b331243630b83c9e5adbf1a107b39ceafea4f5dbbf6da7d35",
+        "file": "inputs/catalog_related/2611.34921v1.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "paper.bbl",
+        "sha256": "9732bdf4b9b1bbf2181ff6010875e68e8f89ca98dbe8d27c44720c952309d16f",
+        "screened": true,
+        "terms": [
+          "bound",
+          "distill",
+          "key",
+          "npt",
+          "tensor",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2001.03514v2",
+    "family": null,
+    "candidate": "N1",
+    "rules": [
+      [
+        "qutrit",
+        "steer"
+      ],
+      [
+        "isotropic",
+        "steer"
+      ],
+      [
+        "visibility",
+        "steer"
+      ],
+      [
+        "qutrit",
+        "povm"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2001.03514v2",
+        "url": "https://arxiv.org/src/2001.03514v2",
+        "archive_sha256": "5837ecfd848121d946dfe6a3fdc1cfb972aa447a94d8e080147238dae2d77a65",
+        "member": "dichotomic-steering.tex",
+        "tex_sha256": "e0ba470407430facc86a9bb8baa9bb1fb0383da68d8d8afbf19fec406aaf6ab9",
+        "file": "inputs/catalog_related/2001.03514v2.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "appendix-dichotomic-steering.pdf",
+        "sha256": "42f46d1e1d368fce47c84214c5dc51c7b2a06a0928d5046103ca266ae7be4eab",
+        "screened": true,
+        "terms": [
+          "isotropic",
+          "povm",
+          "steer",
+          "werner"
+        ]
+      },
+      {
+        "member": "dichotomic-steering.bbl",
+        "sha256": "151e62449176fe27f8ab3e8a6ea78323129595d14189119121a10740e6a79039",
+        "screened": true,
+        "terms": [
+          "bound",
+          "distill",
+          "povm",
+          "qutrit",
+          "steer"
+        ]
+      },
+      {
+        "member": "dichotomic-steering.tex",
+        "sha256": "e0ba470407430facc86a9bb8baa9bb1fb0383da68d8d8afbf19fec406aaf6ab9",
+        "screened": true,
+        "terms": [
+          "isotropic",
+          "povm",
+          "ppt",
+          "qutrit",
+          "steer",
+          "visibility",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2001.03514v2",
+    "family": null,
+    "candidate": "N10",
+    "rules": [
+      [
+        "werner"
+      ],
+      [
+        "qutrit",
+        "steer"
+      ],
+      [
+        "qutrit",
+        "povm"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2001.03514v2",
+        "url": "https://arxiv.org/src/2001.03514v2",
+        "archive_sha256": "5837ecfd848121d946dfe6a3fdc1cfb972aa447a94d8e080147238dae2d77a65",
+        "member": "dichotomic-steering.tex",
+        "tex_sha256": "e0ba470407430facc86a9bb8baa9bb1fb0383da68d8d8afbf19fec406aaf6ab9",
+        "file": "inputs/catalog_related/2001.03514v2.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "appendix-dichotomic-steering.pdf",
+        "sha256": "42f46d1e1d368fce47c84214c5dc51c7b2a06a0928d5046103ca266ae7be4eab",
+        "screened": true,
+        "terms": [
+          "isotropic",
+          "povm",
+          "steer",
+          "werner"
+        ]
+      },
+      {
+        "member": "dichotomic-steering.bbl",
+        "sha256": "151e62449176fe27f8ab3e8a6ea78323129595d14189119121a10740e6a79039",
+        "screened": true,
+        "terms": [
+          "bound",
+          "distill",
+          "povm",
+          "qutrit",
+          "steer"
+        ]
+      },
+      {
+        "member": "dichotomic-steering.tex",
+        "sha256": "e0ba470407430facc86a9bb8baa9bb1fb0383da68d8d8afbf19fec406aaf6ab9",
+        "screened": true,
+        "terms": [
+          "isotropic",
+          "povm",
+          "ppt",
+          "qutrit",
+          "steer",
+          "visibility",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "2001.03514v2",
+    "family": null,
+    "candidate": "#1",
+    "rules": [
+      [
+        "bound"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "2001.03514v2",
+        "url": "https://arxiv.org/src/2001.03514v2",
+        "archive_sha256": "5837ecfd848121d946dfe6a3fdc1cfb972aa447a94d8e080147238dae2d77a65",
+        "member": "dichotomic-steering.tex",
+        "tex_sha256": "e0ba470407430facc86a9bb8baa9bb1fb0383da68d8d8afbf19fec406aaf6ab9",
+        "file": "inputs/catalog_related/2001.03514v2.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "dichotomic-steering.bbl",
+        "sha256": "151e62449176fe27f8ab3e8a6ea78323129595d14189119121a10740e6a79039",
+        "screened": true,
+        "terms": [
+          "bound",
+          "distill",
+          "povm",
+          "qutrit",
+          "steer"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "quant-ph/0703018v2",
+    "family": null,
+    "candidate": "N1",
+    "rules": [
+      [
+        "isotropic",
+        "steer"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "quant-ph/0703018v2",
+        "url": "https://arxiv.org/src/quant-ph/0703018v2",
+        "archive_sha256": "d74b7fc73ab6ed4b6a9c7a096bcc0884aef1c04bb0b7a1b40d6a49feaa11491a",
+        "member": null,
+        "tex_sha256": "0f2d5b6585cd6e243338676d0e7ee59ab2a794278a60ec8e2999da88a8c9fd9f",
+        "file": "inputs/catalog_related/quant-ph_0703018v2.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "quant-ph_0703018v2.tex",
+        "sha256": "0f2d5b6585cd6e243338676d0e7ee59ab2a794278a60ec8e2999da88a8c9fd9f",
+        "screened": true,
+        "terms": [
+          "bound",
+          "husimi_root",
+          "isotropic",
+          "povm",
+          "steer",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "quant-ph/0703018v2",
+    "family": null,
+    "candidate": "N10",
+    "rules": [
+      [
+        "werner"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "quant-ph/0703018v2",
+        "url": "https://arxiv.org/src/quant-ph/0703018v2",
+        "archive_sha256": "d74b7fc73ab6ed4b6a9c7a096bcc0884aef1c04bb0b7a1b40d6a49feaa11491a",
+        "member": null,
+        "tex_sha256": "0f2d5b6585cd6e243338676d0e7ee59ab2a794278a60ec8e2999da88a8c9fd9f",
+        "file": "inputs/catalog_related/quant-ph_0703018v2.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "quant-ph_0703018v2.tex",
+        "sha256": "0f2d5b6585cd6e243338676d0e7ee59ab2a794278a60ec8e2999da88a8c9fd9f",
+        "screened": true,
+        "terms": [
+          "bound",
+          "husimi_root",
+          "isotropic",
+          "povm",
+          "steer",
+          "werner"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "arXiv",
+    "directory": "quant-ph/0703018v2",
+    "family": null,
+    "candidate": "#1",
+    "rules": [
+      [
+        "bound"
+      ]
+    ],
+    "signals": [
+      {
+        "version": "quant-ph/0703018v2",
+        "url": "https://arxiv.org/src/quant-ph/0703018v2",
+        "archive_sha256": "d74b7fc73ab6ed4b6a9c7a096bcc0884aef1c04bb0b7a1b40d6a49feaa11491a",
+        "member": null,
+        "tex_sha256": "0f2d5b6585cd6e243338676d0e7ee59ab2a794278a60ec8e2999da88a8c9fd9f",
+        "file": "inputs/catalog_related/quant-ph_0703018v2.tex"
+      }
+    ],
+    "member_signals": [
+      {
+        "member": "quant-ph_0703018v2.tex",
+        "sha256": "0f2d5b6585cd6e243338676d0e7ee59ab2a794278a60ec8e2999da88a8c9fd9f",
+        "screened": true,
+        "terms": [
+          "bound",
+          "husimi_root",
+          "isotropic",
+          "povm",
+          "steer",
+          "werner"
+        ]
+      }
+    ]
+  }
+]

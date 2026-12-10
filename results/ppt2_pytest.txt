@@ -1,0 +1,9 @@
+C scope: tests/test_ppt2_family272.py tests/test_ppt2_sources.py tests/test_ppt2_versions.py tests/test_pencil.py tests/test_key_rate_independent.py
+....................                                                     [100%]
+20 passed in 14.38s
+exit=0
+Full task4_gate_audit: python -m pytest -q
+........................................................................ [ 80%]
+..................                                                       [100%]
+90 passed in 33.50s
+exit=0

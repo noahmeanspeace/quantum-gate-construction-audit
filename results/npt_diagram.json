@@ -1,0 +1,740 @@
+{
+  "source": "https://arxiv.org/abs/2611.34921v1",
+  "source_tex_sha256": "56efbdf9de4cb86b331243630b83c9e5adbf1a107b39ceafea4f5dbbf6da7d35",
+  "dimension": 8,
+  "integer_scale": 40,
+  "permutations_one_based": [
+    "1234",
+    "1243",
+    "1324",
+    "1342",
+    "1423",
+    "1432",
+    "2134",
+    "2143",
+    "2314",
+    "2341",
+    "2413",
+    "2431",
+    "3124",
+    "3142",
+    "3214",
+    "3241",
+    "3412",
+    "3421",
+    "4123",
+    "4132",
+    "4213",
+    "4231",
+    "4312",
+    "4321"
+  ],
+  "m": [
+    88,
+    77,
+    16,
+    24,
+    24,
+    16,
+    380,
+    40,
+    -288,
+    128,
+    -525,
+    760,
+    -288,
+    -525,
+    884,
+    -876,
+    612,
+    -756,
+    128,
+    760,
+    -876,
+    2060,
+    -756,
+    -172
+  ],
+  "J_unscaled_coefficients": [
+    90,
+    0,
+    0,
+    0,
+    0,
+    185,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -54,
+    0,
+    -111,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "table_I_size_and_count": [
+    [
+      1,
+      56
+    ],
+    [
+      3,
+      336
+    ],
+    [
+      6,
+      280
+    ],
+    [
+      22,
+      8
+    ],
+    [
+      42,
+      28
+    ]
+  ],
+  "gram_determinant": "156036954964637129423943233926941553378505975815314938676707787314701113753600000000000",
+  "operators": {
+    "J_plus_Q": {
+      "coefficients": [
+        3688,
+        77,
+        16,
+        24,
+        24,
+        7416,
+        380,
+        40,
+        -288,
+        128,
+        -525,
+        760,
+        -288,
+        -525,
+        -1276,
+        -876,
+        -3828,
+        -756,
+        128,
+        760,
+        -876,
+        2060,
+        -756,
+        -172
+      ],
+      "hermitian": true,
+      "factors": [
+        {
+          "coefficients_descending": [
+            1,
+            -2797
+          ],
+          "regular_exponent": 1,
+          "physical_exponent": 924,
+          "real_roots": [
+            {
+              "interval": [
+                "2797",
+                "2797"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -1075
+          ],
+          "regular_exponent": 1,
+          "physical_exponent": 420,
+          "real_roots": [
+            {
+              "interval": [
+                "1075",
+                "1075"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -9128,
+            12384199
+          ],
+          "regular_exponent": 2,
+          "physical_exponent": 1280,
+          "real_roots": [
+            {
+              "interval": [
+                "4868089769/2936445",
+                "689272420/415771"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "3105885268/415771",
+                "21935780191/2936445"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -107677,
+            577701512,
+            -261844094240
+          ],
+          "regular_exponent": 3,
+          "physical_exponent": 28,
+          "real_roots": [
+            {
+              "interval": [
+                "1011399589/2024626",
+                "869044652/1739659"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "8824850789/1717971",
+                "6033407822/1174549"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "167924545785/1645663",
+                "170851684282/1674349"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -41427,
+            305491160,
+            -370211761600
+          ],
+          "regular_exponent": 3,
+          "physical_exponent": 36,
+          "real_roots": [
+            {
+              "interval": [
+                "2444407551/1619186",
+                "1309470725/867399"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "20884899549/2753609",
+                "2960085047/390278"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "251982936005/7793417",
+                "7162036903/221510"
+              ],
+              "sign": "positive"
+            }
+          ]
+        }
+      ],
+      "inertia": {
+        "positive": 4096,
+        "zero": 0,
+        "negative": 0
+      },
+      "kernel_projector": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "physical_trace_scaled": 19226096
+    },
+    "J_minus_Q": {
+      "coefficients": [
+        3512,
+        -77,
+        -16,
+        -24,
+        -24,
+        7384,
+        -380,
+        -40,
+        288,
+        -128,
+        525,
+        -760,
+        288,
+        525,
+        -3044,
+        876,
+        -5052,
+        756,
+        -128,
+        -760,
+        876,
+        -2060,
+        756,
+        172
+      ],
+      "hermitian": true,
+      "factors": [
+        {
+          "coefficients_descending": [
+            1,
+            -10445
+          ],
+          "regular_exponent": 1,
+          "physical_exponent": 420,
+          "real_roots": [
+            {
+              "interval": [
+                "10445",
+                "10445"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -83
+          ],
+          "regular_exponent": 1,
+          "physical_exponent": 924,
+          "real_roots": [
+            {
+              "interval": [
+                "83",
+                "83"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            0
+          ],
+          "regular_exponent": 6,
+          "physical_exponent": 64,
+          "real_roots": [
+            {
+              "interval": [
+                "0",
+                "0"
+              ],
+              "sign": "zero"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -5272,
+            96679
+          ],
+          "regular_exponent": 2,
+          "physical_exponent": 1280,
+          "real_roots": [
+            {
+              "interval": [
+                "19950616/1084129",
+                "29725089/1615280"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "8486031071/1615280",
+                "5695577472/1084129"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -107683,
+            436037032
+          ],
+          "regular_exponent": 3,
+          "physical_exponent": 28,
+          "real_roots": [
+            {
+              "interval": [
+                "24862200883/5899642",
+                "1324413953/314275"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "32517660872/314275",
+                "610428948603/5899642"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -23213,
+            9468440
+          ],
+          "regular_exponent": 3,
+          "physical_exponent": 36,
+          "real_roots": [
+            {
+              "interval": [
+                "1396452821/3362315",
+                "1398952661/3368334"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "76790184481/3368334",
+                "76652965274/3362315"
+              ],
+              "sign": "positive"
+            }
+          ]
+        }
+      ],
+      "inertia": {
+        "positive": 4032,
+        "zero": 64,
+        "negative": 0
+      },
+      "kernel_projector": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "physical_trace_scaled": 15062544
+    },
+    "Q_Gamma_in": {
+      "coefficients": [
+        88,
+        77,
+        16,
+        24,
+        24,
+        16,
+        380,
+        40,
+        -288,
+        128,
+        -525,
+        760,
+        -288,
+        -525,
+        884,
+        -876,
+        612,
+        -756,
+        128,
+        760,
+        -876,
+        2060,
+        -756,
+        -172
+      ],
+      "hermitian": true,
+      "factors": [
+        {
+          "coefficients_descending": [
+            1,
+            -245
+          ],
+          "regular_exponent": 1,
+          "physical_exponent": 924,
+          "real_roots": [
+            {
+              "interval": [
+                "245",
+                "245"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -27
+          ],
+          "regular_exponent": 1,
+          "physical_exponent": 420,
+          "real_roots": [
+            {
+              "interval": [
+                "27",
+                "27"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -125
+          ],
+          "regular_exponent": 2,
+          "physical_exponent": 1280,
+          "real_roots": [
+            {
+              "interval": [
+                "125",
+                "125"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -3
+          ],
+          "regular_exponent": 2,
+          "physical_exponent": 1280,
+          "real_roots": [
+            {
+              "interval": [
+                "3",
+                "3"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -27691,
+            17068840,
+            -210068000
+          ],
+          "regular_exponent": 3,
+          "physical_exponent": 36,
+          "real_roots": [
+            {
+              "interval": [
+                "33114937/2635902",
+                "27412863/2182025"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "1042948001/1687849",
+                "923186715/1494034"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "6194802823/228924",
+                "213180650566/7877921"
+              ],
+              "sign": "positive"
+            }
+          ]
+        },
+        {
+          "coefficients_descending": [
+            1,
+            -24405,
+            77356616,
+            -4084910160
+          ],
+          "regular_exponent": 3,
+          "physical_exponent": 28,
+          "real_roots": [
+            {
+              "interval": [
+                "80350239/1495877",
+                "102853325/1914816"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "4424751071/1202796",
+                "4403432882/1197001"
+              ],
+              "sign": "positive"
+            },
+            {
+              "interval": [
+                "46905965915/2268996",
+                "42919737341/2076169"
+              ],
+              "sign": "positive"
+            }
+          ]
+        }
+      ],
+      "inertia": {
+        "positive": 4096,
+        "zero": 0,
+        "negative": 0
+      },
+      "kernel_projector": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "physical_trace_scaled": 2081776
+    }
+  },
+  "eq_2d": {
+    "input_projector": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/8",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "scaled_operator_times_input_projector": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "input_projector_rank": 64,
+    "kernel_equals_input_image": true,
+    "residual_zero": true
+  }
+}

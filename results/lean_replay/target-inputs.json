@@ -1,0 +1,938 @@
+{
+  "ComparatorChallenges/DimensionTenChannel.json": {
+    "git_blob": "5a25c27fc67fa49ccca958f5dc10d7306a35c255",
+    "imports": []
+  },
+  "ComparatorChallenges/DimensionTenChannel.lean": {
+    "git_blob": "229466188e477a520b3a2250fc5981da4d447d67",
+    "imports": []
+  },
+  "ComparatorChallenges/DimensionTenPair.json": {
+    "git_blob": "139e5dc7923b43097872e7bb672cd32b316378da",
+    "imports": []
+  },
+  "ComparatorChallenges/DimensionTenPair.lean": {
+    "git_blob": "9b64053b2a7231c5b0152449bb7ccd60cde6cdd8",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/AlphaMinors.lean": {
+    "git_blob": "8286c437fe1c48f1d30c5792fa7b4c9a329e3d42",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/BorderRelations.lean",
+      "OAI/Analysis/Quantum/DimensionTen/MinorRelations.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Annihilator.lean": {
+    "git_blob": "eea137e97551fea9763d81699282821f78885fb1",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/IntegerPolynomials.lean",
+      "OAI/Analysis/Quantum/DimensionTen/PolynomialData.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/BorderData.lean": {
+    "git_blob": "6c7dd12a9173530f1722cb4b0db2bd1bf7468cc1",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/AlgebraData.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/BorderField.lean": {
+    "git_blob": "a07d4081fddb2f05f58390fb02923851030bef8e",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/FieldRepresentation.lean",
+      "OAI/Analysis/Quantum/DimensionTen/NormalizedMatrices.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/BorderRelations.lean": {
+    "git_blob": "1fe8ec3e83f2fd9550571494f43bcb38fcdd812e",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/LowBasis.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Channel.lean": {
+    "git_blob": "078473ffdf4fe43b215a17bd18616c9d44b90530",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/OrderedChannel.lean",
+      "OAI/InformationTheory/DimensionTen/ChoiTransfer.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/ChoiPairing.lean": {
+    "git_blob": "375e2c2452e7680e429de137da99170bbfbd794f",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/PureMatrices.lean",
+      "OAI/Analysis/Quantum/DimensionTen/TensorKraus.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Cofactors.lean": {
+    "git_blob": "544ed50f2c1c08057610644616b97c4a9c983cf1",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/BorderRelations.lean",
+      "OAI/Analysis/Quantum/DimensionTen/MinorData.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/CompoundTrace.lean": {
+    "git_blob": "f8373d36bf1875c4423377b7c9d5c17998c24d69",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/MinorData.lean",
+      "OAI/Analysis/Quantum/DimensionTen/TensorSymmetry.lean",
+      "OAI/Analysis/Quantum/DimensionTen/Veronese.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/EigenAdjoin.lean": {
+    "git_blob": "6d51c4c6ee5ddcc2dadfb3d9ecec8d6775e05185",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/EigenData.lean": {
+    "git_blob": "aec4533e0fbe20042873100a926bcbc605b074d6",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/BorderRelations.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/EvaluationMinors.lean": {
+    "git_blob": "7e822c1a44d404353d487ee588abd8505316a87f",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/AlphaMinors.lean",
+      "OAI/Analysis/Quantum/DimensionTen/GaloisField.lean",
+      "OAI/Analysis/Quantum/DimensionTen/IndependentMinor.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/ExteriorEvaluation.lean": {
+    "git_blob": "22985fa76fba51d2204bed9fcf3ff19226e258fb",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/ChoiPairing.lean",
+      "OAI/Analysis/Quantum/DimensionTen/CompoundTrace.lean",
+      "OAI/Analysis/Quantum/DimensionTen/ExteriorMaps.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/ExteriorMaps.lean": {
+    "git_blob": "fd43386e8cbc8f83ea3110118d6f02384a0bdb9e",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/PencilKraus.lean",
+      "OAI/Analysis/Quantum/DimensionTen/TensorKraus.lean",
+      "OAI/Analysis/Quantum/DimensionTen/TensorSymmetry.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/FamilyGeometry.lean": {
+    "git_blob": "e6558717d6d39ff4f6574fa9042cd2db757b7181",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/PureMatrices.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/FieldRepresentation.lean": {
+    "git_blob": "33acf475c0c4f219eb450ddbc21924bfaa98c097",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/FrobeniusRoots.lean": {
+    "git_blob": "a9f05f4764c08ada8a9d31fd6fe8eae4dbca818a",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/RootReduction.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/GaloisCertificate.lean": {
+    "git_blob": "773a4ddd313229b0da0808ed7fbf1b5f9497cb9b",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Result.lean",
+      "OAI/Analysis/Quantum/DimensionTen/ModularPermutations.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/GaloisField.lean": {
+    "git_blob": "1db07f4c425a776314121b5ec3d5727004b29681",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/GaloisCertificate.lean",
+      "OAI/Analysis/Quantum/DimensionTen/LowBasis.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/IndependentMinor.lean": {
+    "git_blob": "9aba90b16dd24ae35eb5a7ddbb4f9dfcf4382714",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/IntegerPolynomials.lean": {
+    "git_blob": "42bfe67acdc4ca2f0410defbab8a4a8f8c211f40",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Result.lean",
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Model.lean",
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Result.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Kraus.lean": {
+    "git_blob": "42853e99e6be75f106b4d3eae42a2ad7c12dbdaa",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/PencilModel.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/LowBasis.lean": {
+    "git_blob": "b8d8422851339e05b47ca1591cdd00aabdf58ff5",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/BorderField.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Main.lean": {
+    "git_blob": "5ad9a167579a79361592218cc549c2623d718d8a",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/ExteriorEvaluation.lean",
+      "OAI/Analysis/Quantum/DimensionTen/FamilyGeometry.lean",
+      "OAI/Analysis/Quantum/DimensionTen/TwentyDirections.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/MinorData.lean": {
+    "git_blob": "6c3915648fac51b286344a4e41ec3988b3822390",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/BorderData.lean",
+      "OAI/Analysis/Quantum/DimensionTen/PencilModel.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/MinorRelations.lean": {
+    "git_blob": "a61f193ea8c7f90019a96716e43013e289dd6387",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/MinorData.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Model.lean": {
+    "git_blob": "05196c0974ae8d9ef1e3430070ed89ef20d56b41",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers01.lean": {
+    "git_blob": "8becf0154ee28d14e4a17736807303b1fe073983",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Model.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers02.lean": {
+    "git_blob": "cfc8651bce9e825069eb15ff72edc2c66cf80a2a",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers01.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers03.lean": {
+    "git_blob": "c335eb847385bc8ca211e5e27d21dc3f23237c5f",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers02.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers04.lean": {
+    "git_blob": "3b08a8722d0255da57fadb392cd3020987bd5462",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers03.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers05.lean": {
+    "git_blob": "589332fe8379b1f026ef64252e578102caea1979",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers04.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers06.lean": {
+    "git_blob": "f1d1c6211d14c80c211c2740587c1e6b982450b4",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers05.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers07.lean": {
+    "git_blob": "d8a67a40b9cc894a63a3a6a78da03b95432eb045",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers06.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers08.lean": {
+    "git_blob": "267644836262813d9ae77cdac9170976c316ad14",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers07.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Powers09.lean": {
+    "git_blob": "538af9a4c103f9b3487d2d1f1db397e82661216c",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers08.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod131Result.lean": {
+    "git_blob": "0c14283c3a41f70885ba041e983982fb6b055f84",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Powers09.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Model.lean": {
+    "git_blob": "8ed3ff74007a347eeccb7b7d7e604f270ab123f3",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers01.lean": {
+    "git_blob": "904bd39d2a283a3ba69b27693f249fbc46ce1c07",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Model.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers02.lean": {
+    "git_blob": "dda2043446fc07c086232a06ba03dee0380aa772",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers01.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers03.lean": {
+    "git_blob": "537c6ec800069501f58b2e80881a0e5e25799a3a",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers02.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers04.lean": {
+    "git_blob": "a9e0eb4a2109f35f9ce246b9f9031bc51ecd92bb",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers03.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers05.lean": {
+    "git_blob": "0ec4db49aa33e79789edff596435060f4742996c",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers04.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers06.lean": {
+    "git_blob": "c3f3d1247c80af4057cf3c77544ce7794f230282",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers05.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers07.lean": {
+    "git_blob": "0fa6bd1e103bae9566510a0e55c637a4f1e8cebb",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers06.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers08.lean": {
+    "git_blob": "947bfa0dc4c360dc4373aed412ecd8bc8f9bf435",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers07.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers09.lean": {
+    "git_blob": "ba57b3615741b130420034d47c9be1f9998f5250",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers08.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Powers10.lean": {
+    "git_blob": "614043bc355c625d1601995b40461df5620c9388",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers09.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod139Result.lean": {
+    "git_blob": "6cbe016069c3e95e4c480ee77531018a5f7ee598",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Powers10.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Model.lean": {
+    "git_blob": "e276c54b9379617a60e1773cf42596b4dcd56825",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers01.lean": {
+    "git_blob": "821cf6b06208b5ed60a182c2277525feeb6b3657",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Model.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers02.lean": {
+    "git_blob": "8aa67aefa69f7a671f1277fc81f5682560558385",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers01.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers03.lean": {
+    "git_blob": "360dda165de8021689160b275c252fb37c9f16a7",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers02.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers04.lean": {
+    "git_blob": "e90071df59ff0520c46c8f322690c60215e74542",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers03.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers05.lean": {
+    "git_blob": "09d62740a12c8fbf0b1f1c0e9c0c658190026e19",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers04.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers06.lean": {
+    "git_blob": "c132e66b8b54e66fbce9ecec3c23b7a639cc4ad3",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers05.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers07.lean": {
+    "git_blob": "4dad7ca1d4e423b3fec5b0795ce29d02a449686d",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers06.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers08.lean": {
+    "git_blob": "1e9e87fc6d620851c3a5c712138dcaefec0dd255",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers07.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers09.lean": {
+    "git_blob": "05592eaaf17edf2e15b3d20e0f042849be08db6b",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers08.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Powers10.lean": {
+    "git_blob": "3f6256757ee787251f23f96b5d62fe4073d2d75c",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers09.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Mod41Result.lean": {
+    "git_blob": "c9e2ca4143b4cd08e76c9ade9a5dd054ae903179",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Mod41Powers10.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/ModularPermutations.lean": {
+    "git_blob": "eeab96993c715bc3491cbe6a2e366cba855352b0",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/FrobeniusRoots.lean",
+      "OAI/Analysis/Quantum/DimensionTen/Mod131Result.lean",
+      "OAI/Analysis/Quantum/DimensionTen/Mod139Result.lean",
+      "OAI/Analysis/Quantum/DimensionTen/RootPermutation.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/NormalizedMatrices.lean": {
+    "git_blob": "bffd93a4539aab2850cc8194123e434b93010ab6",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Annihilator.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/PencilKraus.lean": {
+    "git_blob": "bae3dcbae992dcf9465f34c7e5779958ad710c22",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Kraus.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/PencilModel.lean": {
+    "git_blob": "f1eccb45a9f2a953fccf1a67e5a6c178a9664d02",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/TensorModel.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/PencilPoints.lean": {
+    "git_blob": "1e2338358e25353b798562875eb34f19afadc5ba",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/AlphaMinors.lean",
+      "OAI/Analysis/Quantum/DimensionTen/Cofactors.lean",
+      "OAI/Analysis/Quantum/DimensionTen/EigenAdjoin.lean",
+      "OAI/Analysis/Quantum/DimensionTen/EigenData.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/PolynomialData.lean": {
+    "git_blob": "dffcdbbff0dc0a4073615def6d2fc1653ed27f05",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/BorderData.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/PureMatrices.lean": {
+    "git_blob": "78bd9cd67ed123cf2112d871f7eb2a804f410095",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/PencilModel.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/QuadraticBounds.lean": {
+    "git_blob": "ff8019b0d5e6e303d6681442cb8cd001fb590850",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/EvaluationMinors.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/RootPermutation.lean": {
+    "git_blob": "5c43cd7146cf2a559c0f7a6c9769fab40e4551b5",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/RootReduction.lean": {
+    "git_blob": "43dd8525d6582d4bd52ab889745fe2a7b9a82054",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/DimensionTen/TensorKraus.lean": {
+    "git_blob": "73b77c11ebf8b39d04ca27b4904eba1514c351e5",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Kraus.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/TensorSymmetry.lean": {
+    "git_blob": "3ac91c657af92cfadfa72e4d5f3200d401e69ded",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/PencilModel.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/TwentyDirections.lean": {
+    "git_blob": "219b0078af68c03991fc0d90d02b72c6cad7a84d",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/PencilPoints.lean",
+      "OAI/Analysis/Quantum/DimensionTen/QuadraticBounds.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/DimensionTen/Veronese.lean": {
+    "git_blob": "7501426a4011e2eb6418649152c0f1de185bbf06",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/PureMatrices.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/AffineMinors.lean": {
+    "git_blob": "51a0a0f13c41f2534658304887842e09980b97f1",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/PencilData.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/AlgebraData.lean": {
+    "git_blob": "ee5f2b5b85c1bd9561b5546abc6ca017a659b5e6",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/PPTSquare/ChannelCompletion.lean": {
+    "git_blob": "a1a1f671b95a76db9a2b9bb78991042f84900a41",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Compression.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/ChannelModel.lean": {
+    "git_blob": "d10f909bb9994b3eabe5c7542c841b9d93bbb3bd",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Directions.lean",
+      "OAI/Analysis/Quantum/PPTSquare/SplittingField.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Commutators.lean": {
+    "git_blob": "d9813142d870a4aab6b52f4560f49f049033c880",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/MatrixInverse.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Compression.lean": {
+    "git_blob": "6ede43123e2c365ad37bc96919ce2b60d3e4623d",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/TraceCompletion.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Directions.lean": {
+    "git_blob": "5e1db20190ba9eeab3c3cbc56257283bb616f77f",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/PencilPoints.lean",
+      "OAI/Analysis/Quantum/PPTSquare/QuadraticEvaluation.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/EigenGalois.lean": {
+    "git_blob": "813c683219fdc692288b3abc697663256a14d192",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/EigenRows.lean",
+      "OAI/Analysis/Quantum/PPTSquare/MatrixSelection.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/EigenRows.lean": {
+    "git_blob": "b169e95e26c424720dd62cb569d046764e49fc10",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Evaluation.lean": {
+    "git_blob": "32f88f8f9d8ad808840e113657243a0ff8d1c69a",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/EigenRows.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Recurrence.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/ExplicitMaps.lean": {
+    "git_blob": "17c3540e272817c0b3925a7b8dbe8460ca0900e3",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/QuadraticCriterion.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/FieldExtension.lean": {
+    "git_blob": "0bb4a13a52cf0ba10ef9cbff73f5cae8cf08f890",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Evaluation.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/GaloisAction.lean": {
+    "git_blob": "349ba142144435f5b764c5688626d159700eed18",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/PPTSquare/InfinityMinors.lean": {
+    "git_blob": "4b9746971e2231fb4492f985d32575a8724d34d1",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/AffineMinors.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/MatrixInverse.lean": {
+    "git_blob": "8be4549333f9e895bcc5183c0bb6ee355e1daf10",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/AlgebraData.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/MatrixSelection.lean": {
+    "git_blob": "f9e964d27a1abd67cbbe36f48d19171236a99a2c",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod131Data.lean": {
+    "git_blob": "4305ff32e8a85125a36e41f2dc532dabdcacfbf8",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/ModularSupport.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod131Powers01.lean": {
+    "git_blob": "833de687af430bfda13ff9d7fc896161613b5380",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Products.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod131Powers02.lean": {
+    "git_blob": "fd7c9502b7b3682078efdbaf659a5a8570e45323",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Powers01.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod131Powers03.lean": {
+    "git_blob": "56e30a8f5b1241342ca2d0dcdf7a30d30ef1056f",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Powers02.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod131Powers04.lean": {
+    "git_blob": "00daccb40b5305bc229700bb21d6ee289e33021d",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Powers03.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod131Products.lean": {
+    "git_blob": "8f2b21bd821a6b2dc0d0e56273fb92f9c49578bb",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Reduction.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod131Reduction.lean": {
+    "git_blob": "d478e77db89770e2e173a2eae841ea833f7d5636",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Data.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod131Result.lean": {
+    "git_blob": "58bb629741835bbaa4bc92f9343a367e13c89af1",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Data.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Powers01.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Powers02.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Powers03.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Powers04.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Products.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Reduction.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Data.lean": {
+    "git_blob": "b5ebd153947de0a4c0372a6d36d5ba0891f4e783",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/ModularSupport.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Powers01.lean": {
+    "git_blob": "2c0dff040feac61ea0f506a13db5a4004c3f09b2",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Products.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Powers02.lean": {
+    "git_blob": "1ffeb1083f1317d4b6b69c24408066473ae3cc5e",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers01.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Powers03.lean": {
+    "git_blob": "7b7e972f02d4a56157e685f50c7cee4b4259fd2b",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers02.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Powers04.lean": {
+    "git_blob": "53cf65ed65089f2508a515aa2d7e25e4cad94856",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers03.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Powers05.lean": {
+    "git_blob": "a1413ca5ead359bac7ba12b7905d7b2a6b7b9eb2",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers04.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Products.lean": {
+    "git_blob": "c639e0535ed2a0f1d95ed05142abe05de96d51ae",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Reduction.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Reduction.lean": {
+    "git_blob": "5660c8ef52f0dad8686404dd26ec6a3d7f213dd8",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Data.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod139Result.lean": {
+    "git_blob": "b76d6079967daf63f31612f9d1cdab0aaa26f1ec",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Data.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers01.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers02.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers03.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers04.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Powers05.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Products.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Reduction.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Data.lean": {
+    "git_blob": "904f95dbe2222906bc71360985498ce63664c66d",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/ModularSupport.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Powers01.lean": {
+    "git_blob": "1b336bf340b8e9097ebd0a6211f48309c4f59282",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Products.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Powers02.lean": {
+    "git_blob": "dbeae37e9ff1801e2866440c5d5e4d436e8bcddb",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers01.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Powers03.lean": {
+    "git_blob": "82d7e3b4200e6a292bfc0ab53b20c52b9c1fcf30",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers02.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Powers04.lean": {
+    "git_blob": "962efa924ddcab99092d754e665cbb3d51d4698b",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers03.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Powers05.lean": {
+    "git_blob": "734212eb249a88ef8ace6fa51ce919b47c20485c",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers04.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Powers06.lean": {
+    "git_blob": "7cea209f3787a9866a3fd24ce6619d6b79abb854",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers05.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Products.lean": {
+    "git_blob": "824b5008d2c26d7a69d36d5a222cebc2bfa4fd97",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Reduction.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Reduction.lean": {
+    "git_blob": "da19242d2b46bde3df9cd2eb9077b0c8db6f3b4a",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Data.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Mod41Result.lean": {
+    "git_blob": "3db58a17de37b2e04b86d38715345a83e1aa7cd5",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Data.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers01.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers02.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers03.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers04.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers05.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Powers06.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Products.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Reduction.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Modular.lean": {
+    "git_blob": "6859c5d93c99f531f283196a2b06bf0d1cf28913",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Mod131Result.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod139Result.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Mod41Result.lean",
+      "OAI/Analysis/Quantum/PPTSquare/ModularSupport.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/ModularSupport.lean": {
+    "git_blob": "eb956e0f323e894a7201affecaa26a6cb21931b7",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Multiplication.lean": {
+    "git_blob": "052b4a9d0ae2208ba22df0aa153a960de05c2bc8",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Commutators.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/OrderedChannel.lean": {
+    "git_blob": "9e5a8f09d126399eb79b201726b9f057dd599ccc",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/PairResult.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/PairResult.lean": {
+    "git_blob": "ed1688a5b3d3523ce112bac49cc210f9512bb4bf",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/ExplicitMaps.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/PencilData.lean": {
+    "git_blob": "c0c9812e34dd62ef1fe2eb9ebdc305b1204025b0",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Recurrence.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/PencilGeometry.lean": {
+    "git_blob": "d404ca4bfff79a984208f0e8ea9a40b0d78c730b",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Evaluation.lean",
+      "OAI/Analysis/Quantum/PPTSquare/InfinityMinors.lean",
+      "OAI/Analysis/Quantum/PPTSquare/MatrixSelection.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/PencilPoints.lean": {
+    "git_blob": "d4f57be8205b98d7e7e7aba07f6b6b06a057837e",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/PencilGeometry.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/QuadraticBasis.lean": {
+    "git_blob": "e4ea5082cfe6b2055128356043d22ff9434982f8",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/PPTSquare/QuadraticCriterion.lean": {
+    "git_blob": "78b5cf1a022c8be16da5498732e04024ab86ed96",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/SymmetricVectors.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/QuadraticEvaluation.lean": {
+    "git_blob": "058d02cab022cc768a4450a9e93acfc3d094dbb6",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Evaluation.lean",
+      "OAI/Analysis/Quantum/PPTSquare/QuadraticBasis.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/Recurrence.lean": {
+    "git_blob": "6261ab7e890b08632abf8ecc6f3efcab54b96111",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/Multiplication.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/SplittingField.lean": {
+    "git_blob": "075f442ddc40f3bc1ea130d39f663e41da29b486",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/EigenGalois.lean",
+      "OAI/Analysis/Quantum/PPTSquare/FieldExtension.lean",
+      "OAI/Analysis/Quantum/PPTSquare/GaloisAction.lean",
+      "OAI/Analysis/Quantum/PPTSquare/Modular.lean",
+      "OAI/Analysis/Quantum/PPTSquare/SplittingSetup.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/SplittingSetup.lean": {
+    "git_blob": "a42431396bad51b7fbcc7bfc3b029ca521249d65",
+    "imports": []
+  },
+  "OAI/Analysis/Quantum/PPTSquare/SymmetricVectors.lean": {
+    "git_blob": "14136ad8467165029bbc820de090df0ccae67a99",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/TensorPositivity.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/TensorModel.lean": {
+    "git_blob": "2b2cde15ef3b0f769c2c29b8418b36457ebd5c69",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/ChannelCompletion.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/TensorPositivity.lean": {
+    "git_blob": "e0c634d457ae4d36c84cf1f05782cde52d4d6072",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/TensorModel.lean"
+    ]
+  },
+  "OAI/Analysis/Quantum/PPTSquare/TraceCompletion.lean": {
+    "git_blob": "e141ad993cfd8f7c1eeef2c865581ab455809d70",
+    "imports": [
+      "OAI/Analysis/Quantum/PPTSquare/ChannelModel.lean"
+    ]
+  },
+  "OAI/InformationTheory/DimensionTen/ChoiTransfer.lean": {
+    "git_blob": "b394cf5a4bfda22de35a385c0ef9a426d8d32708",
+    "imports": [
+      "OAI/Analysis/Quantum/DimensionTen/Main.lean",
+      "OAI/InformationTheory/SecretKey/Main.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/Construction.lean": {
+    "git_blob": "502a0c30d368bc0d2ecbecba20cb64076c923e77",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/MatrixBasics.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/Discussion.lean": {
+    "git_blob": "4213657477f4d65764d79a2ec8817019e31a25a4",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/MatrixMeasure.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/Extensions.lean": {
+    "git_blob": "649d7636589c28b9d0d8e74c0f720ea82efb4081",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/KeyRate.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/Gap.lean": {
+    "git_blob": "10d7ff17f1387f2256ad3c798943e4188398b299",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/Discussion.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/KeyRate.lean": {
+    "git_blob": "469939551b672b5faa555140e95a461dfe18cf21",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/Purification.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/Main.lean": {
+    "git_blob": "8b140d53ec10d2c9d6e8e0059449a6b3e2d69103",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/Extensions.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/MatrixBasics.lean": {
+    "git_blob": "b41d2a67f623d4854e9ee3d57e60230de8130b5f",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/Model.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/MatrixMeasure.lean": {
+    "git_blob": "43f6b614f120b231c90e91cb5b39b666c2375d0b",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/Sampling.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/Model.lean": {
+    "git_blob": "3bce66a98765b55edcea7127c22c429b9cd5e7a2",
+    "imports": []
+  },
+  "OAI/InformationTheory/SecretKey/Purification.lean": {
+    "git_blob": "d3815c47e9dfa4f0cc275059cf1291ffecd24c2e",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/Gap.lean"
+    ]
+  },
+  "OAI/InformationTheory/SecretKey/Sampling.lean": {
+    "git_blob": "afa68be42f6e7fbdbd9c609c873c99a07e4965cd",
+    "imports": [
+      "OAI/InformationTheory/SecretKey/Construction.lean"
+    ]
+  }
+}

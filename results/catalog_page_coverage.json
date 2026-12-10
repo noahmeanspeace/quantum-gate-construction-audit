@@ -1,0 +1,28 @@
+{
+  "unique_primary_pdfs": 769,
+  "primary_pages": 37599,
+  "pages_under_40_chars": 1,
+  "pages_without_text": 0,
+  "short_page_locations": [
+    {
+      "git_blob": "4978827a06af588066d6866b6041f2317d649b4f",
+      "locations": [
+        [
+          "revised",
+          "A-finite-Smith-Toda-complex-V4-at-the-prime-1009-September-23-2026",
+          "paper.pdf"
+        ],
+        [
+          "upstream",
+          "A-finite-Smith-Toda-complex-V4-at-the-prime-1009-September-23-2026",
+          "paper.pdf"
+        ]
+      ],
+      "pages": 44,
+      "under_40_chars": [
+        2
+      ],
+      "without_text": []
+    }
+  ]
+}

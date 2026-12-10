@@ -1,0 +1,27 @@
+{
+  "decimal_digits": 85,
+  "cases": {
+    "1": {
+      "mass_residual": "8.04305873354379518e-87",
+      "branch_probability_residual": "1.00614909516518205e-87",
+      "shield_trace_norm": "0.185817544046268807",
+      "eve_root_fidelity": "0.185817544046268807",
+      "privacy_identity_residual": "0.0",
+      "four_effect_slack": "0.757165717697004778",
+      "mismatch_probability": "0.460666901025683793",
+      "ccq_unhalved_error_to_actual_eve_marginal": "0.984777682965008471",
+      "lower_fidelity_slack": "0.178206385528773043"
+    },
+    "2": {
+      "mass_residual": "1.60861174670875904e-86",
+      "branch_probability_residual": "2.01151624786651424e-87",
+      "shield_trace_norm": "0.224870755801085876",
+      "eve_root_fidelity": "0.224870755801085876",
+      "privacy_identity_residual": "4.82583524012627711e-86",
+      "four_effect_slack": "0.721261817690180547",
+      "mismatch_probability": "0.493602272184917899",
+      "ccq_unhalved_error_to_actual_eve_marginal": "0.99863538476035366",
+      "lower_fidelity_slack": "0.224188448181262706"
+    }
+  }
+}

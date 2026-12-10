@@ -1,0 +1,94 @@
+{
+  "upstream": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "lean": "4.34.1",
+  "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "lake": "5.0.0-src+5045d00",
+  "leantar": "0.1.20",
+  "comparator_commit": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+  "lean4export_commit": "076e8e57707e813375e8f9da8bf989799ace9680",
+  "mathlib_cache_count": 8908,
+  "targets": {
+    "Pair": {
+      "declaration": "OAI.DimensionTen.main_pair",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "enable_nanoda": false,
+      "reported_template_axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "oai_closure_modules": 129,
+      "direct_compiled_modules": 129,
+      "solution_query_exit": 0,
+      "reported_solution_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "comparator_runs": {
+        "comparator-Pair-retry.log": {
+          "exit": 1,
+          "accepted": false
+        },
+        "comparator-Pair.log": {
+          "exit": 1,
+          "accepted": false
+        }
+      },
+      "independent_export_comparison_exit": 0,
+      "independent_export_comparison_and_kernel_accepted": true,
+      "previous_export_attempt": {
+        "log": "verify-exports-Pair.log",
+        "exit": null,
+        "recorded_acceptance": null
+      },
+      "current_evidence": "sidecar-final/outcome.json"
+    },
+    "Channel": {
+      "declaration": "OAI.DimensionTen.exists_channel_fin21",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "enable_nanoda": false,
+      "reported_template_axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "oai_closure_modules": 148,
+      "direct_compiled_modules": 148,
+      "solution_query_exit": 0,
+      "reported_solution_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "comparator_runs": {},
+      "independent_export_comparison_exit": 0,
+      "independent_export_comparison_and_kernel_accepted": true,
+      "previous_export_attempt": {
+        "log": "verify-exports-Channel.log",
+        "exit": 1,
+        "recorded_acceptance": false
+      },
+      "current_evidence": "sidecar-final/outcome.json"
+    }
+  },
+  "ext4_scratch_exists": false,
+  "disk_free_at_snapshot_bytes": 22737035264,
+  "sidecar_end_state": {
+    "record": "sidecar-final/outcome.json",
+    "observed_utc": "2026-11-29T11:26:22.795170+00:00",
+    "accepted_primary_targets": 2,
+    "state_key_compiled_and_queried": false
+  }
+}

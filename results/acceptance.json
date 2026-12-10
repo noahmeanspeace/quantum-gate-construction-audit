@@ -1,0 +1,52 @@
+{
+  "completed_utc": "2026-11-29T11:27:22.165949+00:00",
+  "command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "cwd": ".",
+  "exit": 0,
+  "pytest_output": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed in 30.75s\n",
+  "reviews": 129,
+  "grades": {
+    "N1": "PARTIAL",
+    "N10": "PARTIAL",
+    "N3": "PARTIAL",
+    "#2": "PARTIAL",
+    "N5": "PARTIAL",
+    "N6": "PARTIAL",
+    "#4": "PARTIAL",
+    "#1": "COLLISION",
+    "#3": "COLLISION"
+  },
+  "claim_statuses": {
+    "proved": 9,
+    "certified": 3,
+    "numerical": 1,
+    "refuted": 2,
+    "conjecture": 5
+  },
+  "sha256": {
+    "results/AUDIT_VERDICT.md": "fe0f69443a0985cb9c7c8da629245c603b2017fa9136459bf7353dc61ab42a1d",
+    "results/collision_report.md": "5d56d0f2432959bc248dd7ee61743d2c9ec9a9fc5c3f3ffb00d78a06bf8205f6",
+    "results/collision_hits.json": "0f538ff18914488fe58cf8b98bd138290fab027ed0e9dfb1365986b425cfb30a",
+    "results/npt_b_report.md": "5d0c5e5c36b14d0327196e8b0945feb0266a5febf78a7ad482578ff0dec9d347",
+    "results/ppt2_verdict.md": "9d709dd04a30c9f5c9c289a2058c1a7bf59f8fda45915e06e3ad15392bf0e712",
+    "results/ppt2_family272.json": "00cc2764a85826b23d319faae88c09624a79559adf4b1d2617f62de8b8e8c6e4",
+    "docs/channel_normalization.md": "6c3a34a52c2f78c17c9a4119e3d4e28986d1c9e792a7395934b85cc71584aa6f",
+    "docs/lean_replay_family272.md": "92a96d1c97bfd20807f4a327a96129a9ad13df7bdd6d4afc498cf27849c4f69b",
+    "results/manuscript.pdf": "0d9119fe76e323b05ef92c331e8291d5ac3ad23bfc01b586646b33451012cb90",
+    "docs/manuscript.tex": "0ab19b48c37a8133854addec879ce4e6ac71328fdf95f85dd29d5a1c1ab88180",
+    "docs/model_audit.md": "faac1dbcf25ed084f8dbb36dca39a51a94a900e27a6527170d3f158959f8c94b",
+    "docs/issues.md": "b0e8097d9231397ce449e955f7dd96b22274c87f4860d88acfb5b226825dbb8c",
+    "docs/derivation.md": "67e102b926f3df1a2347554c695375b46f35ac25bf28c4353ccc1926fe70ef01",
+    "results/npt_b_evidence.json": "983db99e73505c4fc2143c18b98695405167bf6eab4a5b000a57c0a798fb8dd9",
+    "results/npt_projection_search.csv": "395f227599cd196321f53a3942330704367103c1129751e90681dddcdbb73179",
+    "results/ppt2_versions.json": "e7c39bb6ef1673de612f7211da694eb24d5bb4a65655a5d0370e462719fb2557",
+    "results/channel_normalization.json": "a0f12ef0029a9728218efd3bfb864d66fec5518d99901cc1b3567d91ceb19930",
+    "results/lean_replay/sidecar-final/Pair-verify.log": "07ff168bfd79572bf749130a0039878f212755fa5cb5a8dc8eec56d25e8039c2",
+    "results/lean_replay/sidecar-final/Channel-verify.log": "b7b93605a40a184aba3016ccae310e0e2e2a4aff122590f51c025c70c383fdc0"
+  }
+}

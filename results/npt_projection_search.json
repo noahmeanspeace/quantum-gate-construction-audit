@@ -1,0 +1,25 @@
+{
+  "seed": 261134921,
+  "state_scaling": "(1448/23)^n",
+  "absolute_detection_tolerance": 1e-12,
+  "runs": [
+    {
+      "n": 2,
+      "active_letters": 8,
+      "trials": 192,
+      "max_ratio": 0.9991077303001851,
+      "exceeds_one": 0,
+      "min_rank_two_pt": 0.9297158702136739,
+      "exact_full_space_pt_lower_bound": "11/23"
+    },
+    {
+      "n": 3,
+      "active_letters": 3,
+      "trials": 192,
+      "max_ratio": 0.9991120161072121,
+      "exceeds_one": 0,
+      "min_rank_two_pt": 0.8064727934708564,
+      "exact_full_space_pt_lower_bound": "2591/12167"
+    }
+  ]
+}

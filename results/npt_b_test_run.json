@@ -1,0 +1,29 @@
+{
+    "checked_utc":  "2026-11-29T10:12:54.1363495Z",
+    "python":  "python",
+    "base_args":  [
+                      "-m",
+                      "pytest",
+                      "-q"
+                  ],
+    "b_selectors":  [
+                        "tests/test_npt_b_recheck.py",
+                        "tests/test_npt_finite_sources.py",
+                        "tests/test_npt_finite_certificate.py",
+                        "tests/test_diagram_exact.py",
+                        "tests/test_diagram_gram.py",
+                        "tests/test_copies.py",
+                        "tests/test_cross_audit.py::test_both_npt_certificates_refer_to_same_q_and_inertias"
+                    ],
+    "b_exit":  0,
+    "b_output":  [
+                     "..................................                                       [100%]",
+                     "34 passed in 12.69s"
+                 ],
+    "workspace_exit":  0,
+    "workspace_output":  [
+                             "........................................................................ [ 80%]",
+                             ".................                                                        [100%]",
+                             "89 passed in 32.15s"
+                         ]
+}
